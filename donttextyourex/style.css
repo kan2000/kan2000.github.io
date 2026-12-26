@@ -1,0 +1,15 @@
+:root{--ink:#080d1b;--night:#111d38;--lift:#213357;--paper:#f7ebda;--red:#ff4a31;--pink:#ff6ea3;--mint:#82e5bf;--bulb:#ffd96a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--paper);font:18px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:40px 22px 64px}
+h1,h2{font-family:Futura,"Avenir Next Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(2.6rem,11vw,5rem);margin:0 0 24px;text-transform:uppercase}
+.text h1{font-size:clamp(2rem,7vw,3rem)}
+h2{font-size:1.45rem;margin:36px 0 6px;color:var(--bulb)}
+p{margin:0 0 16px;max-width:62ch}
+a{color:var(--mint);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--bulb);outline-offset:3px}
+.sent{display:block;width:fit-content;margin:0 0 28px auto;background:var(--pink);color:var(--ink);border:3px solid var(--ink);border-radius:26px 26px 2px 26px;padding:12px 26px;font-size:1.7rem;font-weight:700}
+.pictures{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:32px 0}
+.pictures img{width:100%;height:auto;border-radius:18px;display:block}
+nav{display:flex;gap:24px;margin-top:28px;font-weight:700}
