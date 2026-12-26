@@ -1,0 +1,5755 @@
+{
+ "version": 2,
+ "firstDay": "2026-12-26",
+ "items": [
+  {
+   "id": "slinky",
+   "emoji": "🌀",
+   "title": "A Slinky",
+   "detail": "Its original store price",
+   "price": 1.0,
+   "fact": "The price later went up because spring steel got more expensive.",
+   "source": "https://en.wikipedia.org/wiki/Slinky"
+  },
+  {
+   "id": "barbie",
+   "emoji": "👱‍♀️",
+   "title": "The very first Barbie",
+   "detail": "Store price, 1959",
+   "price": 3.0,
+   "fact": "A mint 1959 Barbie in its box sold for $3,552.50 in 2004.",
+   "source": "https://en.wikipedia.org/wiki/Barbie"
+  },
+  {
+   "id": "etch",
+   "emoji": "✏️",
+   "title": "An Etch A Sketch",
+   "detail": "Store price, 1960",
+   "price": 2.99,
+   "fact": "It launched on July 12, 1960, near the peak of the baby boom.",
+   "source": "https://en.wikipedia.org/wiki/Etch_A_Sketch"
+  },
+  {
+   "id": "petrock",
+   "emoji": "🪨",
+   "title": "A Pet Rock",
+   "detail": "Store price, 1975",
+   "price": 4.0,
+   "fact": "It really was just a rock in a box. Nearly 1.5 million were sold, and it made its inventor a millionaire.",
+   "source": "https://en.wikipedia.org/wiki/Pet_Rock"
+  },
+  {
+   "id": "swoosh",
+   "emoji": "👟",
+   "title": "The Nike logo",
+   "detail": "What the designer was paid, 1971",
+   "price": 35.0,
+   "fact": "Carolyn Davidson billed 17.5 hours of work for the Swoosh.",
+   "source": "https://en.wikipedia.org/wiki/Swoosh"
+  },
+  {
+   "id": "rpi",
+   "emoji": "🍓",
+   "title": "A Raspberry Pi computer",
+   "detail": "Launch price, 2012",
+   "price": 35.0,
+   "fact": "A cheaper $25 version followed a year later.",
+   "source": "https://en.wikipedia.org/wiki/Raspberry_Pi"
+  },
+  {
+   "id": "arizona",
+   "emoji": "🥤",
+   "title": "A big can of AriZona Iced Tea",
+   "detail": "Price printed on the US can",
+   "price": 0.99,
+   "fact": "The price is printed on the can so shops can't quietly raise it.",
+   "source": "https://en.wikipedia.org/wiki/Arizona_Beverage_Company"
+  },
+  {
+   "id": "caesars",
+   "emoji": "🍕",
+   "title": "A Hot-N-Ready pizza",
+   "detail": "Little Caesars, 1997",
+   "price": 5.0,
+   "fact": "One large pepperoni pizza, no phone call needed.",
+   "source": "https://en.wikipedia.org/wiki/Little_Caesars"
+  },
+  {
+   "id": "woodstock",
+   "emoji": "🎸",
+   "title": "A three-day Woodstock ticket",
+   "detail": "Bought in advance, 1969",
+   "price": 18.0,
+   "fact": "It was $24 at the gate.",
+   "source": "https://en.wikipedia.org/wiki/Woodstock"
+  },
+  {
+   "id": "furby",
+   "emoji": "🦉",
+   "title": "A Furby",
+   "detail": "Store price, 1998",
+   "price": 35.0,
+   "fact": "That Christmas, resale prices went over $100, and sometimes to several hundred.",
+   "source": "https://en.wikipedia.org/wiki/Furby"
+  },
+  {
+   "id": "elmo",
+   "emoji": "🔴",
+   "title": "Tickle Me Elmo",
+   "detail": "Store price, 1996",
+   "price": 28.99,
+   "fact": "Scalpers were asking up to $1,500 by the end of the year.",
+   "source": "https://en.wikipedia.org/wiki/Tickle_Me_Elmo"
+  },
+  {
+   "id": "oscars",
+   "emoji": "🏆",
+   "title": "A guest ticket to the first Oscars",
+   "detail": "Hollywood, 1929",
+   "price": 5.0,
+   "fact": "The first ceremony was a private dinner.",
+   "source": "https://en.wikipedia.org/wiki/Academy_Awards"
+  },
+  {
+   "id": "comicpay",
+   "emoji": "✍️",
+   "title": "Creating Superman's first story",
+   "detail": "What the two creators were paid, 1938",
+   "price": 130.0,
+   "fact": "Jerry Siegel and Joe Shuster got $10 a page for Action Comics #1.",
+   "source": "https://en.wikipedia.org/wiki/Action_Comics_1"
+  },
+  {
+   "id": "hopemail",
+   "emoji": "📦",
+   "title": "Mailing the Hope Diamond",
+   "detail": "Postage and insurance, 1958",
+   "price": 145.29,
+   "fact": "It went by registered mail in plain brown paper. The stamps were only $2.44 of it.",
+   "source": "https://en.wikipedia.org/wiki/Hope_Diamond"
+  },
+  {
+   "id": "sx70",
+   "emoji": "📸",
+   "title": "A Polaroid SX-70 camera",
+   "detail": "Launch price, 1972",
+   "price": 180.0,
+   "fact": "Each pack of ten photos cost another $6.90.",
+   "source": "https://en.wikipedia.org/wiki/Polaroid_SX-70"
+  },
+  {
+   "id": "walkman",
+   "emoji": "🎧",
+   "title": "The first Sony Walkman",
+   "detail": "Japan, 1979, in US dollars",
+   "price": 150.0,
+   "fact": "It went on sale on July 1, 1979 for around 33,000 yen.",
+   "source": "https://en.wikipedia.org/wiki/Walkman"
+  },
+  {
+   "id": "atari",
+   "emoji": "🕹️",
+   "title": "An Atari 2600",
+   "detail": "Launch price, 1977",
+   "price": 189.95,
+   "fact": "It helped bring swappable game cartridges into living rooms.",
+   "source": "https://en.wikipedia.org/wiki/Atari_2600"
+  },
+  {
+   "id": "odyssey",
+   "emoji": "📺",
+   "title": "The first home video game console",
+   "detail": "Magnavox Odyssey, 1972",
+   "price": 99.95,
+   "fact": "Its inventor had hoped to sell it for $25.",
+   "source": "https://en.wikipedia.org/wiki/Magnavox_Odyssey"
+  },
+  {
+   "id": "nes",
+   "emoji": "🍄",
+   "title": "A Nintendo NES Deluxe Set",
+   "detail": "US test launch, 1985",
+   "price": 179.99,
+   "fact": "The set came with a light gun and a little robot called R.O.B.",
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System"
+  },
+  {
+   "id": "gameboy",
+   "emoji": "👾",
+   "title": "The original Game Boy",
+   "detail": "US launch, 1989",
+   "price": 89.95,
+   "fact": "It reached North America on July 31, 1989.",
+   "source": "https://en.wikipedia.org/wiki/Game_Boy"
+  },
+  {
+   "id": "n64",
+   "emoji": "🎮",
+   "title": "A Nintendo 64",
+   "detail": "US launch, 1996",
+   "price": 199.0,
+   "fact": "Nintendo had been aiming for under $250.",
+   "source": "https://en.wikipedia.org/wiki/Nintendo_64"
+  },
+  {
+   "id": "ps1",
+   "emoji": "🎮",
+   "title": "The first PlayStation",
+   "detail": "US launch, 1995",
+   "price": 299.0,
+   "fact": "That was $100 less than the Sega Saturn.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_(console)"
+  },
+  {
+   "id": "ps3",
+   "emoji": "🎮",
+   "title": "A 60 GB PlayStation 3",
+   "detail": "US launch, 2006",
+   "price": 599.99,
+   "fact": "The price was one of the main complaints at launch.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_3"
+  },
+  {
+   "id": "xbox",
+   "emoji": "🟩",
+   "title": "The first Xbox",
+   "detail": "US launch, 2001",
+   "price": 299.0,
+   "fact": "Microsoft lost about $125 on every one it sold.",
+   "source": "https://en.wikipedia.org/wiki/Xbox_(console)"
+  },
+  {
+   "id": "wii",
+   "emoji": "🎳",
+   "title": "A Nintendo Wii",
+   "detail": "US launch, 2006",
+   "price": 249.99,
+   "fact": "It launched on November 19, 2006.",
+   "source": "https://en.wikipedia.org/wiki/Wii"
+  },
+  {
+   "id": "ds",
+   "emoji": "🎮",
+   "title": "The first Nintendo DS",
+   "detail": "US launch, 2004",
+   "price": 149.99,
+   "fact": "Nine months later it dropped to $129.99.",
+   "source": "https://en.wikipedia.org/wiki/Nintendo_DS"
+  },
+  {
+   "id": "palm",
+   "emoji": "📟",
+   "title": "A PalmPilot Personal",
+   "detail": "Launch price, 1997",
+   "price": 299.0,
+   "fact": "It had 512 KB of memory. The Professional had twice that, for $399.",
+   "source": "https://en.wikipedia.org/wiki/PalmPilot"
+  },
+  {
+   "id": "ape",
+   "emoji": "🐵",
+   "title": "A Bored Ape NFT, brand new",
+   "detail": "Launch price in 2021, in US dollars",
+   "price": 190.0,
+   "fact": "They sold out in 12 hours. At the peak, single apes went for millions.",
+   "source": "https://en.wikipedia.org/wiki/Bored_Ape"
+  },
+  {
+   "id": "iphone",
+   "emoji": "📱",
+   "title": "The first iPhone, 4 GB",
+   "detail": "US launch, 2007",
+   "price": 499.0,
+   "fact": "It also needed a two-year contract. The 8 GB model was $599.",
+   "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)"
+  },
+  {
+   "id": "ipad",
+   "emoji": "📱",
+   "title": "The first iPad",
+   "detail": "Cheapest model, 2010",
+   "price": 499.0,
+   "fact": "Analysts had expected it to cost much more.",
+   "source": "https://en.wikipedia.org/wiki/IPad_(1st_generation)"
+  },
+  {
+   "id": "kindle",
+   "emoji": "📖",
+   "title": "The first Amazon Kindle",
+   "detail": "Launch price, 2007",
+   "price": 399.0,
+   "fact": "That's many times the price of a basic Kindle today.",
+   "source": "https://en.wikipedia.org/wiki/Amazon_Kindle"
+  },
+  {
+   "id": "c64",
+   "emoji": "⌨️",
+   "title": "A Commodore 64",
+   "detail": "Launch price, 1982",
+   "price": 595.0,
+   "fact": "The price came down fast once memory chips got cheaper.",
+   "source": "https://en.wikipedia.org/wiki/Commodore_64"
+  },
+  {
+   "id": "hp35",
+   "emoji": "🧮",
+   "title": "The first pocket scientific calculator",
+   "detail": "HP-35, 1972",
+   "price": 395.0,
+   "fact": "It put sines and logarithms in a shirt pocket.",
+   "source": "https://en.wikipedia.org/wiki/HP-35"
+  },
+  {
+   "id": "apple1",
+   "emoji": "🍎",
+   "title": "The first Apple computer",
+   "detail": "Apple I, 1976",
+   "price": 666.66,
+   "fact": "It went on sale in July 1976, sold as a bare circuit board.",
+   "source": "https://en.wikipedia.org/wiki/Apple_I"
+  },
+  {
+   "id": "juicero",
+   "emoji": "🧃",
+   "title": "A Wi-Fi juice press",
+   "detail": "Juicero, launch price, 2016",
+   "price": 699.0,
+   "fact": "The price was cut to $399 less than a year later.",
+   "source": "https://en.wikipedia.org/wiki/Juicero"
+  },
+  {
+   "id": "modelt",
+   "emoji": "🚗",
+   "title": "A Ford Model T Runabout",
+   "detail": "Brand new, 1909",
+   "price": 825.0,
+   "fact": "By 1925, mass production had brought it down to $260.",
+   "source": "https://en.wikipedia.org/wiki/Ford_Model_T"
+  },
+  {
+   "id": "colortv",
+   "emoji": "📺",
+   "title": "One of the first color TVs",
+   "detail": "RCA CT-100, 1954",
+   "price": 1000.0,
+   "fact": "That was half the price of a new low-end car.",
+   "source": "https://en.wikipedia.org/wiki/CT-100"
+  },
+  {
+   "id": "glass",
+   "emoji": "👓",
+   "title": "Google Glass",
+   "detail": "Explorer version, 2013",
+   "price": 1500.0,
+   "fact": "Early buyers were nicknamed Glass Explorers.",
+   "source": "https://en.wikipedia.org/wiki/Google_Glass"
+  },
+  {
+   "id": "mac",
+   "emoji": "🖥️",
+   "title": "The first Macintosh",
+   "detail": "Launch price, 1984",
+   "price": 2495.0,
+   "fact": "A separate numeric keypad was another $99.",
+   "source": "https://en.wikipedia.org/wiki/Macintosh_128K"
+  },
+  {
+   "id": "visionpro",
+   "emoji": "🥽",
+   "title": "An Apple Vision Pro",
+   "detail": "US starting price, 2024",
+   "price": 3499.0,
+   "fact": "Apple announced it at its 2023 developer conference.",
+   "source": "https://en.wikipedia.org/wiki/Apple_Vision_Pro"
+  },
+  {
+   "id": "dynatac",
+   "emoji": "📞",
+   "title": "The first handheld cell phone",
+   "detail": "Motorola DynaTAC, 1984",
+   "price": 3995.0,
+   "fact": "The price in today's money is well over $12,000.",
+   "source": "https://en.wikipedia.org/wiki/Motorola_DynaTAC"
+  },
+  {
+   "id": "segway",
+   "emoji": "🛴",
+   "title": "A Segway",
+   "detail": "Launch price",
+   "price": 5000.0,
+   "fact": "The high price is one reason given for why it was discontinued.",
+   "source": "https://en.wikipedia.org/wiki/Segway"
+  },
+  {
+   "id": "next",
+   "emoji": "⬛",
+   "title": "Steve Jobs's NeXT Computer",
+   "detail": "Launch price, 1988",
+   "price": 6500.0,
+   "fact": "It was aimed at universities.",
+   "source": "https://en.wikipedia.org/wiki/NeXT_Computer"
+  },
+  {
+   "id": "lisa",
+   "emoji": "🖥️",
+   "title": "An Apple Lisa",
+   "detail": "Launch price, 1983",
+   "price": 9995.0,
+   "fact": "It came out a year before the much cheaper Macintosh.",
+   "source": "https://en.wikipedia.org/wiki/Apple_Lisa"
+  },
+  {
+   "id": "birkin",
+   "emoji": "👜",
+   "title": "A Hermès Birkin 25 bag",
+   "detail": "Starting store price, 2020",
+   "price": 11400.0,
+   "fact": "Rare ones have sold for hundreds of thousands.",
+   "source": "https://en.wikipedia.org/wiki/Birkin_bag"
+  },
+  {
+   "id": "fyre",
+   "emoji": "🏝️",
+   "title": "A Fyre Festival VIP package",
+   "detail": "Bahamas, 2017",
+   "price": 12000.0,
+   "fact": "It promised airfare and a luxury tent. The festival fell apart.",
+   "source": "https://en.wikipedia.org/wiki/Fyre_Festival"
+  },
+  {
+   "id": "goldwatch",
+   "emoji": "⌚",
+   "title": "The priciest first Apple Watch",
+   "detail": "Solid gold Edition, 2015",
+   "price": 17000.0,
+   "fact": "The gold Edition range started at $10,000.",
+   "source": "https://en.wikipedia.org/wiki/Apple_Watch"
+  },
+  {
+   "id": "hollywood",
+   "emoji": "🪧",
+   "title": "Building the Hollywood Sign",
+   "detail": "Construction cost, 1923",
+   "price": 21000.0,
+   "fact": "It first read HOLLYWOODLAND, as an advert for houses.",
+   "source": "https://en.wikipedia.org/wiki/Hollywood_Sign"
+  },
+  {
+   "id": "delorean",
+   "emoji": "🚘",
+   "title": "A DeLorean",
+   "detail": "Brand new, 1981",
+   "price": 25000.0,
+   "fact": "Time machine not included. By 1983 it cost $34,000.",
+   "source": "https://en.wikipedia.org/wiki/DMC_DeLorean"
+  },
+  {
+   "id": "tyres",
+   "emoji": "🛞",
+   "title": "A set of tires for a Bugatti Veyron",
+   "detail": "All four",
+   "price": 25000.0,
+   "fact": "They were made specially to survive the car's top speed.",
+   "source": "https://en.wikipedia.org/wiki/Bugatti_Veyron"
+  },
+  {
+   "id": "banana",
+   "emoji": "🍌",
+   "title": "A banana taped to a wall",
+   "detail": "Comedian, by Maurizio Cattelan, 2019",
+   "price": 120000.0,
+   "fact": "Two copies sold at this price. A third went for $150,000.",
+   "source": "https://en.wikipedia.org/wiki/Comedian_(artwork)"
+  },
+  {
+   "id": "pinkdress",
+   "emoji": "👗",
+   "title": "Marilyn Monroe's pink dress",
+   "detail": "From Gentlemen Prefer Blondes, sold 2010",
+   "price": 370000.0,
+   "fact": "The estimate had been $150,000 to $250,000.",
+   "source": "https://en.wikipedia.org/wiki/Pink_dress_of_Marilyn_Monroe"
+  },
+  {
+   "id": "macallan",
+   "emoji": "🥃",
+   "title": "A decanter of 64-year-old Macallan",
+   "detail": "Auction, 2010",
+   "price": 460000.0,
+   "fact": "It came in a one-of-a-kind Lalique crystal decanter.",
+   "source": "https://en.wikipedia.org/wiki/The_Macallan_distillery"
+  },
+  {
+   "id": "slippers",
+   "emoji": "👠",
+   "title": "Dorothy's ruby slippers",
+   "detail": "One pair, auction, 2000",
+   "price": 666000.0,
+   "fact": "The same pair had cost $165,000 in 1988.",
+   "source": "https://en.wikipedia.org/wiki/Ruby_slippers"
+  },
+  {
+   "id": "jenny",
+   "emoji": "✈️",
+   "title": "A stamp with an upside-down plane",
+   "detail": "Inverted Jenny, auction, November 2007",
+   "price": 977500.0,
+   "fact": "A printing mistake made it famous.",
+   "source": "https://en.wikipedia.org/wiki/Inverted_Jenny"
+  },
+  {
+   "id": "pixels",
+   "emoji": "🟦",
+   "title": "Every pixel on one web page",
+   "detail": "The Million Dollar Homepage, 2006",
+   "price": 1037100.0,
+   "fact": "A student sold a million pixels at $1 each. The last ones were auctioned.",
+   "source": "https://en.wikipedia.org/wiki/The_Million_Dollar_Homepage"
+  },
+  {
+   "id": "mario",
+   "emoji": "🍄",
+   "title": "A sealed copy of Super Mario Bros.",
+   "detail": "Private sale, 2021",
+   "price": 2000000.0,
+   "fact": "A year earlier, a near-mint sealed copy sold for $114,000.",
+   "source": "https://en.wikipedia.org/wiki/Super_Mario_Bros."
+  },
+  {
+   "id": "jordans",
+   "emoji": "👟",
+   "title": "Michael Jordan's worn sneakers",
+   "detail": "Air Jordan 13s, sold 2023",
+   "price": 2200000.0,
+   "fact": "It was a record price for sneakers at the time.",
+   "source": "https://en.wikipedia.org/wiki/Air_Jordan"
+  },
+  {
+   "id": "wutang",
+   "emoji": "💿",
+   "title": "The only copy of a Wu-Tang Clan album",
+   "detail": "Bought in 2021",
+   "price": 4000000.0,
+   "fact": "The US government had seized it from its first owner, Martin Shkreli.",
+   "source": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_Shaolin"
+  },
+  {
+   "id": "rhein",
+   "emoji": "🏞️",
+   "title": "A photo of a river and some grass",
+   "detail": "Rhein II, by Andreas Gursky, 2011",
+   "price": 4338500.0,
+   "fact": "It was the most expensive photograph sold at auction at the time.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_photographs"
+  },
+  {
+   "id": "marilyn",
+   "emoji": "👗",
+   "title": "Marilyn Monroe's birthday-song dress",
+   "detail": "Auction, 2016",
+   "price": 4800000.0,
+   "fact": "The dress cost $1,440.33 to make in 1962.",
+   "source": "https://en.wikipedia.org/wiki/Happy_Birthday,_Mr._President"
+  },
+  {
+   "id": "banana2",
+   "emoji": "🍌",
+   "title": "The taped banana, five years later",
+   "detail": "Auction, November 2024",
+   "price": 6200000.0,
+   "fact": "The buyer was crypto entrepreneur Justin Sun.",
+   "source": "https://en.wikipedia.org/wiki/Comedian_(artwork)"
+  },
+  {
+   "id": "superbowl",
+   "emoji": "🏈",
+   "title": "A 30-second Super Bowl ad",
+   "detail": "Top price, 2022",
+   "price": 7000000.0,
+   "fact": "At the first Super Bowl it was tens of thousands.",
+   "source": "https://en.wikipedia.org/wiki/Super_Bowl_commercials"
+  },
+  {
+   "id": "alaska",
+   "emoji": "🧊",
+   "title": "All of Alaska",
+   "detail": "Paid to Russia, 1867",
+   "price": 7200000.0,
+   "fact": "That's about two cents an acre.",
+   "source": "https://en.wikipedia.org/wiki/Alaska_Purchase"
+  },
+  {
+   "id": "cray",
+   "emoji": "💻",
+   "title": "A Cray-1 supercomputer",
+   "detail": "1977",
+   "price": 7900000.0,
+   "fact": "More than 80 were sold, far beyond the dozen or so expected.",
+   "source": "https://en.wikipedia.org/wiki/Cray-1"
+  },
+  {
+   "id": "guiana",
+   "emoji": "📮",
+   "title": "The world's most famous stamp",
+   "detail": "British Guiana 1c Magenta, 2021",
+   "price": 8307000.0,
+   "fact": "It had sold for even more, $9.48 million, in 2014.",
+   "source": "https://en.wikipedia.org/wiki/British_Guiana_1c_magenta"
+  },
+  {
+   "id": "superman",
+   "emoji": "🦸",
+   "title": "A copy of Superman #1",
+   "detail": "Auction, November 2025",
+   "price": 9120000.0,
+   "fact": "It set a new auction record for a comic book.",
+   "source": "https://en.wikipedia.org/wiki/Superman_(comic_book)"
+  },
+  {
+   "id": "flatiron",
+   "emoji": "🏙️",
+   "title": "A 1904 photo of a New York building",
+   "detail": "The Flatiron, by Edward Steichen, 2022",
+   "price": 11800000.0,
+   "fact": "It was sold at Christie's in New York.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_photographs"
+  },
+  {
+   "id": "mantle",
+   "emoji": "⚾",
+   "title": "A 1952 Mickey Mantle card",
+   "detail": "Auction, August 2022",
+   "price": 12600000.0,
+   "fact": "It was graded 9.5 out of 10.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sports_cards"
+  },
+  {
+   "id": "kobe",
+   "emoji": "🏀",
+   "title": "A Jordan and Kobe signed card",
+   "detail": "The only one made, sold August 2025",
+   "price": 12932000.0,
+   "fact": "It carries logo patches from both players' jerseys.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sports_cards"
+  },
+  {
+   "id": "action",
+   "emoji": "🦸",
+   "title": "A copy of Action Comics #1",
+   "detail": "Private sale, January 2026",
+   "price": 15000000.0,
+   "fact": "This copy was once stolen from actor Nicolas Cage.",
+   "source": "https://en.wikipedia.org/wiki/Action_Comics_1"
+  },
+  {
+   "id": "louisiana",
+   "emoji": "🗺️",
+   "title": "The Louisiana Purchase",
+   "detail": "Paid to France, 1803",
+   "price": 15000000.0,
+   "fact": "The French had first asked for more.",
+   "source": "https://en.wikipedia.org/wiki/Louisiana_Purchase"
+  },
+  {
+   "id": "brooklyn",
+   "emoji": "🌉",
+   "title": "Building the Brooklyn Bridge",
+   "detail": "Construction cost, 1883",
+   "price": 15500000.0,
+   "fact": "Brooklyn paid two-thirds of the bill.",
+   "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"
+  },
+  {
+   "id": "strad",
+   "emoji": "🎻",
+   "title": "The Lady Blunt Stradivarius",
+   "detail": "A 1721 violin, auction, 2011",
+   "price": 15900000.0,
+   "fact": "That was more than four times the old auction record.",
+   "source": "https://en.wikipedia.org/wiki/Lady_Blunt_Stradivarius"
+  },
+  {
+   "id": "disneyland",
+   "emoji": "🏰",
+   "title": "Building Disneyland",
+   "detail": "Construction cost, 1955",
+   "price": 17000000.0,
+   "fact": "It was built in about a year.",
+   "source": "https://en.wikipedia.org/wiki/Disneyland"
+  },
+  {
+   "id": "daytona",
+   "emoji": "⌚",
+   "title": "Paul Newman's own Rolex Daytona",
+   "detail": "Auction, 2017",
+   "price": 17752500.0,
+   "fact": "His wife gave it to him, with an engraving asking him to drive carefully.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_watches_sold_at_auction"
+  },
+  {
+   "id": "eagle",
+   "emoji": "🪙",
+   "title": "A 1933 gold double eagle coin",
+   "detail": "Face value $20, auction, 2021",
+   "price": 18900000.0,
+   "fact": "Almost every one was melted down before it could be spent.",
+   "source": "https://en.wikipedia.org/wiki/1933_double_eagle"
+  },
+  {
+   "id": "shredded",
+   "emoji": "🖼️",
+   "title": "A Banksy that shredded itself",
+   "detail": "Love Is in the Bin, auction, 2021",
+   "price": 25300000.0,
+   "fact": "It had sold for about $1.4 million in 2018, seconds before it shredded.",
+   "source": "https://en.wikipedia.org/wiki/Love_Is_in_the_Bin"
+  },
+  {
+   "id": "codex",
+   "emoji": "📜",
+   "title": "Leonardo da Vinci's notebook",
+   "detail": "Codex Leicester, bought by Bill Gates, 1994",
+   "price": 30800000.0,
+   "fact": "An earlier owner paid $5.1 million in 1980.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_books_and_manuscripts"
+  },
+  {
+   "id": "patek",
+   "emoji": "⌚",
+   "title": "The most expensive watch at auction",
+   "detail": "Patek Philippe Grandmaster Chime, 2019",
+   "price": 31000000.0,
+   "fact": "It was a one-off made in steel for a charity sale.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_watches_sold_at_auction"
+  },
+  {
+   "id": "stan",
+   "emoji": "🦖",
+   "title": "Stan, a T. rex skeleton",
+   "detail": "Auction, October 2020",
+   "price": 31800000.0,
+   "fact": "A Stegosaurus called Apex beat Stan's record in 2024.",
+   "source": "https://en.wikipedia.org/wiki/Stan_(dinosaur)"
+  },
+  {
+   "id": "empire",
+   "emoji": "🏢",
+   "title": "Building the Empire State Building",
+   "detail": "Construction cost, 1931",
+   "price": 40948900.0,
+   "fact": "That's less than some paintings cost today.",
+   "source": "https://en.wikipedia.org/wiki/Empire_State_Building"
+  },
+  {
+   "id": "constitution",
+   "emoji": "📜",
+   "title": "A first printing of the US Constitution",
+   "detail": "Auction, November 2021",
+   "price": 43200000.0,
+   "fact": "Billionaire Ken Griffin bought it.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_books_and_manuscripts"
+  },
+  {
+   "id": "apex",
+   "emoji": "🦕",
+   "title": "Apex, a Stegosaurus skeleton",
+   "detail": "Auction, July 2024",
+   "price": 44600000.0,
+   "fact": "It took the fossil record from Stan the T. rex.",
+   "source": "https://en.wikipedia.org/wiki/Stan_(dinosaur)"
+  },
+  {
+   "id": "everydays",
+   "emoji": "🖼️",
+   "title": "A digital picture by Beeple",
+   "detail": "Everydays NFT, Christie's, 2021",
+   "price": 69300000.0,
+   "fact": "The buyer got a token, not a canvas.",
+   "source": "https://en.wikipedia.org/wiki/Everydays:_the_First_5000_Days"
+  },
+  {
+   "id": "pinkstar",
+   "emoji": "💎",
+   "title": "The Pink Star diamond",
+   "detail": "Auction, 2017",
+   "price": 71200000.0,
+   "fact": "A sale at a higher price in 2013 fell through.",
+   "source": "https://en.wikipedia.org/wiki/Pink_Star_(diamond)"
+  },
+  {
+   "id": "rabbit",
+   "emoji": "🐰",
+   "title": "A shiny steel rabbit",
+   "detail": "Rabbit, by Jeff Koons, 2019",
+   "price": 91100000.0,
+   "fact": "Two of the rabbits first sold for $40,000 each.",
+   "source": "https://en.wikipedia.org/wiki/Rabbit_(Koons)"
+  },
+  {
+   "id": "pointing",
+   "emoji": "🗿",
+   "title": "A thin bronze man, pointing",
+   "detail": "By Alberto Giacometti, auction, 2015",
+   "price": 141300000.0,
+   "fact": "It set the auction record for a sculpture.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sculptures"
+  },
+  {
+   "id": "slr",
+   "emoji": "🏎️",
+   "title": "The most expensive car ever sold",
+   "detail": "1955 Mercedes 300 SLR coupe, 2022",
+   "price": 143000000.0,
+   "fact": "Only two were ever built.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction"
+  },
+  {
+   "id": "salvator",
+   "emoji": "🖼️",
+   "title": "Salvator Mundi",
+   "detail": "Painting credited to Leonardo, 2017",
+   "price": 450300000.0,
+   "fact": "In 2005 it was estimated at just $1,200 to $1,800.",
+   "source": "https://en.wikipedia.org/wiki/Salvator_Mundi_(painting)"
+  },
+  {
+   "id": "burj",
+   "emoji": "🏙️",
+   "title": "Building the Burj Khalifa",
+   "detail": "Construction cost, 2010",
+   "price": 1500000000.0,
+   "fact": "The fountain outside cost another $217 million.",
+   "source": "https://en.wikipedia.org/wiki/Burj_Khalifa"
+  },
+  {
+   "id": "webb",
+   "emoji": "🔭",
+   "title": "The James Webb Space Telescope",
+   "detail": "Total cost by launch, 2021",
+   "price": 10000000000.0,
+   "fact": "The first plan had a budget of $1 billion.",
+   "source": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope"
+  },
+  {
+   "id": "whatsapp",
+   "emoji": "💬",
+   "title": "WhatsApp",
+   "detail": "Facebook's price, 2014",
+   "price": 19000000000.0,
+   "fact": "Only $4 billion of it was cash.",
+   "source": "https://en.wikipedia.org/wiki/WhatsApp"
+  },
+  {
+   "id": "twitter",
+   "emoji": "🐦",
+   "title": "Twitter",
+   "detail": "Elon Musk's price, 2022",
+   "price": 44000000000.0,
+   "fact": "His first offer was $43 billion.",
+   "source": "https://en.wikipedia.org/wiki/Acquisition_of_Twitter_by_Elon_Musk"
+  },
+  {
+   "id": "iss",
+   "emoji": "🛰️",
+   "title": "The International Space Station",
+   "detail": "Total cost by 2010",
+   "price": 150000000000.0,
+   "fact": "A dozen or more countries shared the bill.",
+   "source": "https://en.wikipedia.org/wiki/International_Space_Station"
+  },
+  {
+   "id": "trs80",
+   "emoji": "⌨️",
+   "title": "A TRS-80 home computer",
+   "detail": "Launch price, 1977",
+   "price": 599.95,
+   "fact": "RadioShack sold it to people used to spending about $30.",
+   "source": "https://en.wikipedia.org/wiki/TRS-80"
+  },
+  {
+   "id": "apple2",
+   "emoji": "🍏",
+   "title": "An Apple II",
+   "detail": "Launch price with 4 KB, 1977",
+   "price": 1298.0,
+   "fact": "With the full 48 KB it cost $2,638.",
+   "source": "https://en.wikipedia.org/wiki/Apple_II_(original)"
+  },
+  {
+   "id": "osborne",
+   "emoji": "💼",
+   "title": "An Osborne 1 portable",
+   "detail": "Launch price, 1981",
+   "price": 1795.0,
+   "fact": "It came with about $1,500 of software.",
+   "source": "https://en.wikipedia.org/wiki/Osborne_1"
+  },
+  {
+   "id": "ibmpc",
+   "emoji": "🖥️",
+   "title": "The first IBM PC",
+   "detail": "Starting price, 1981",
+   "price": 1565.0,
+   "fact": "An earlier IBM desktop had cost as much as $20,000.",
+   "source": "https://en.wikipedia.org/wiki/IBM_Personal_Computer"
+  },
+  {
+   "id": "altair",
+   "emoji": "🎛️",
+   "title": "An Altair 8800 kit",
+   "detail": "You build it yourself, 1975",
+   "price": 439.0,
+   "fact": "Ready-built, it cost $621.",
+   "source": "https://en.wikipedia.org/wiki/Altair_8800"
+  },
+  {
+   "id": "neogeo",
+   "emoji": "🕹️",
+   "title": "A Neo Geo console",
+   "detail": "US launch price",
+   "price": 649.99,
+   "fact": "It was one of the most expensive consoles of its time.",
+   "source": "https://en.wikipedia.org/wiki/Neo_Geo_(system)"
+  },
+  {
+   "id": "threedo",
+   "emoji": "💿",
+   "title": "A 3DO Interactive Multiplayer",
+   "detail": "US launch, 1993",
+   "price": 699.99,
+   "fact": "Rival consoles cost far less.",
+   "source": "https://en.wikipedia.org/wiki/3DO"
+  },
+  {
+   "id": "jaguar",
+   "emoji": "🐆",
+   "title": "An Atari Jaguar",
+   "detail": "US launch, 1993",
+   "price": 249.95,
+   "fact": "It was cut to $149.99 in 1995.",
+   "source": "https://en.wikipedia.org/wiki/Atari_Jaguar"
+  },
+  {
+   "id": "saturn",
+   "emoji": "🪐",
+   "title": "A Sega Saturn",
+   "detail": "US launch, 1995",
+   "price": 399.0,
+   "fact": "Sony announced $299 for the PlayStation the same day.",
+   "source": "https://en.wikipedia.org/wiki/Sega_Saturn"
+  },
+  {
+   "id": "virtualboy",
+   "emoji": "🥽",
+   "title": "A Virtual Boy",
+   "detail": "US launch, 1995",
+   "price": 179.99,
+   "fact": "A color screen would have pushed it past $500.",
+   "source": "https://en.wikipedia.org/wiki/Virtual_Boy"
+  },
+  {
+   "id": "mariachi",
+   "emoji": "🎸",
+   "title": "Making El Mariachi",
+   "detail": "Filming budget, 1992",
+   "price": 7225.0,
+   "fact": "The studio later spent about $200,000 finishing it.",
+   "source": "https://en.wikipedia.org/wiki/El_Mariachi"
+  },
+  {
+   "id": "napoleon",
+   "emoji": "🕺",
+   "title": "Making Napoleon Dynamite",
+   "detail": "Budget, 2004",
+   "price": 400000.0,
+   "fact": "Its star was first paid just $1,000.",
+   "source": "https://en.wikipedia.org/wiki/Napoleon_Dynamite"
+  },
+  {
+   "id": "jaws",
+   "emoji": "🦈",
+   "title": "Making Jaws",
+   "detail": "Final cost, 1975",
+   "price": 9000000.0,
+   "fact": "The plan was $4 million. The mechanical shark kept breaking.",
+   "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
+  },
+  {
+   "id": "starwars",
+   "emoji": "⚔️",
+   "title": "Making the first Star Wars",
+   "detail": "Budget, 1977",
+   "price": 11000000.0,
+   "fact": "The Force Awakens cost almost 50 times as much in 2015.",
+   "source": "https://en.wikipedia.org/wiki/Star_Wars_(film)"
+  },
+  {
+   "id": "titanic",
+   "emoji": "🚢",
+   "title": "Making the movie Titanic",
+   "detail": "Budget, 1997",
+   "price": 200000000.0,
+   "fact": "That's about $1 million per minute on screen.",
+   "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)"
+  },
+  {
+   "id": "whitehouse",
+   "emoji": "🏛️",
+   "title": "Building the White House",
+   "detail": "Reported cost, 1800",
+   "price": 232371.83,
+   "fact": "It took eight years.",
+   "source": "https://en.wikipedia.org/wiki/White_House"
+  },
+  {
+   "id": "rushmore",
+   "emoji": "🗿",
+   "title": "Carving Mount Rushmore",
+   "detail": "Total cost, 1941",
+   "price": 989992.32,
+   "fact": "Yes, they counted the 32 cents.",
+   "source": "https://en.wikipedia.org/wiki/Mount_Rushmore"
+  },
+  {
+   "id": "needle",
+   "emoji": "🗼",
+   "title": "Building the Space Needle",
+   "detail": "Construction cost, 1962",
+   "price": 4500000.0,
+   "fact": "A renovation in 2000 cost $21 million.",
+   "source": "https://en.wikipedia.org/wiki/Space_Needle"
+  },
+  {
+   "id": "arch",
+   "emoji": "🌉",
+   "title": "Building the Gateway Arch",
+   "detail": "Construction cost, 1965",
+   "price": 13000000.0,
+   "fact": "It is 630 feet tall and just as wide.",
+   "source": "https://en.wikipedia.org/wiki/Gateway_Arch"
+  },
+  {
+   "id": "hoover",
+   "emoji": "🌊",
+   "title": "Building the Hoover Dam",
+   "detail": "1931 budget",
+   "price": 49000000.0,
+   "fact": "The winning bid was within $24,000 of the government's secret estimate.",
+   "source": "https://en.wikipedia.org/wiki/Hoover_Dam"
+  },
+  {
+   "id": "nano",
+   "emoji": "🚙",
+   "title": "A Tata Nano",
+   "detail": "Target price at launch, in US dollars",
+   "price": 2000.0,
+   "fact": "It was announced as the cheapest production car in the world.",
+   "source": "https://en.wikipedia.org/wiki/Tata_Nano"
+  },
+  {
+   "id": "mustang",
+   "emoji": "🐎",
+   "title": "One of the first Ford Mustangs",
+   "detail": "Base price, 1964",
+   "price": 2368.0,
+   "fact": "The one Steve McQueen drove sold for over $3 million in 2020.",
+   "source": "https://en.wikipedia.org/wiki/Ford_Mustang_(first_generation)"
+  },
+  {
+   "id": "corvette",
+   "emoji": "🏁",
+   "title": "One of the first Corvettes",
+   "detail": "Brand new, 1953",
+   "price": 3490.0,
+   "fact": "One from the same generation sold for $825,000 in 2021.",
+   "source": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1)"
+  },
+  {
+   "id": "f40",
+   "emoji": "🏎️",
+   "title": "A Ferrari F40",
+   "detail": "Suggested store price, 1987",
+   "price": 400000.0,
+   "fact": "That was about five times the car before it.",
+   "source": "https://en.wikipedia.org/wiki/Ferrari_F40"
+  },
+  {
+   "id": "gto",
+   "emoji": "🐴",
+   "title": "A 1962 Ferrari 250 GTO",
+   "detail": "Auction, August 2018",
+   "price": 48405000.0,
+   "fact": "Another one sold for $51.7 million in 2023.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction"
+  },
+  {
+   "id": "hulahoop",
+   "emoji": "⭕",
+   "title": "A Wham-O Hula Hoop",
+   "detail": "Los Angeles store price, 1958",
+   "price": 1.98,
+   "fact": "It first went on sale at one Los Angeles department store chain in June 1958.",
+   "source": "https://en.wikipedia.org/wiki/Hula_hoop"
+  },
+  {
+   "id": "simon",
+   "emoji": "🔴",
+   "title": "A Simon memory game",
+   "detail": "Store price, 1978",
+   "price": 24.95,
+   "fact": "It became one of the top-selling toys that Christmas.",
+   "source": "https://en.wikipedia.org/wiki/Simon_(game)"
+  },
+  {
+   "id": "putty",
+   "emoji": "🥚",
+   "title": "An egg of Silly Putty",
+   "detail": "Original price",
+   "price": 1.0,
+   "fact": "The man who named it was $12,000 in debt, and borrowed $147 to buy his first batch.",
+   "source": "https://en.wikipedia.org/wiki/Silly_Putty"
+  },
+  {
+   "id": "atomlab",
+   "emoji": "☢️",
+   "title": "A toy atomic energy lab",
+   "detail": "Gilbert U-238 set, 1950",
+   "price": 49.5,
+   "fact": "It came with a battery-powered Geiger counter. Fewer than 5,000 were sold.",
+   "source": "https://en.wikipedia.org/wiki/Gilbert_U-238_Atomic_Energy_Laboratory"
+  },
+  {
+   "id": "gijoe",
+   "emoji": "🪖",
+   "title": "A prototype G.I. Joe",
+   "detail": "Auction, 2003",
+   "price": 200001.0,
+   "fact": "Hasbro licensed the whole idea from its inventor for $100,000.",
+   "source": "https://en.wikipedia.org/wiki/G.I._Joe"
+  },
+  {
+   "id": "dnd",
+   "emoji": "🐉",
+   "title": "Printing the first D&D games",
+   "detail": "A run of 1,000 copies, 1974",
+   "price": 2000.0,
+   "fact": "Artists were paid $2 for each small drawing.",
+   "source": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons_(1974)"
+  },
+  {
+   "id": "monoboard",
+   "emoji": "🎩",
+   "title": "A hand-drawn early Monopoly board",
+   "detail": "Auction, 2010",
+   "price": 146500.0,
+   "fact": "It is now in The Strong National Museum of Play.",
+   "source": "https://en.wikipedia.org/wiki/Monopoly_(game)"
+  },
+  {
+   "id": "monopatent",
+   "emoji": "🚂",
+   "title": "The patent behind Monopoly",
+   "detail": "What Parker Brothers paid Lizzie Magie",
+   "price": 500.0,
+   "fact": "They bought it after learning that Charles Darrow wasn't the game's only inventor.",
+   "source": "https://en.wikipedia.org/wiki/Monopoly_(game)"
+  },
+  {
+   "id": "blacklotus",
+   "emoji": "🌺",
+   "title": "A top-graded Black Lotus Magic card",
+   "detail": "Sale price, 2024",
+   "price": 3000000.0,
+   "fact": "Rapper Post Malone paid $800,000 for a signed artist's proof in 2022.",
+   "source": "https://en.wikipedia.org/wiki/Black_Lotus_(Magic:_The_Gathering)"
+  },
+  {
+   "id": "aibo",
+   "emoji": "🐕",
+   "title": "Sony's first robot dog",
+   "detail": "AIBO, 1999",
+   "price": 2500.0,
+   "fact": "The next model was cheaper, and sold over 65,000.",
+   "source": "https://en.wikipedia.org/wiki/AIBO"
+  },
+  {
+   "id": "speakspell",
+   "emoji": "🔤",
+   "title": "Starting work on the Speak & Spell",
+   "detail": "First budget, 1976",
+   "price": 25000.0,
+   "fact": "It grew out of Texas Instruments' research into computer speech.",
+   "source": "https://en.wikipedia.org/wiki/Speak_%26_Spell_(toy)"
+  },
+  {
+   "id": "rubik",
+   "emoji": "🧩",
+   "title": "The Rubik's Cube brand",
+   "detail": "Bought by Spin Master, 2020",
+   "price": 50000000.0,
+   "fact": "One of the biggest cubes on sale is 21×21×21, and costs over $1,000.",
+   "source": "https://en.wikipedia.org/wiki/Rubik's_Cube"
+  },
+  {
+   "id": "ipod",
+   "emoji": "🎵",
+   "title": "The first iPod",
+   "detail": "Launch price, 2001",
+   "price": 399.0,
+   "fact": "It promised to hold 1,000 songs.",
+   "source": "https://en.wikipedia.org/wiki/iPod_Classic"
+  },
+  {
+   "id": "airpodsmax",
+   "emoji": "🎧",
+   "title": "AirPods Max headphones",
+   "detail": "Apple's list price",
+   "price": 549.0,
+   "fact": "They use the same H1 chip as some of Apple's much cheaper earbuds.",
+   "source": "https://en.wikipedia.org/wiki/AirPods_Max"
+  },
+  {
+   "id": "newton",
+   "emoji": "📝",
+   "title": "Apple's first Newton MessagePad",
+   "detail": "Launch price, 1993",
+   "price": 699.0,
+   "fact": "Over 50,000 were sold in its first few months.",
+   "source": "https://en.wikipedia.org/wiki/MessagePad"
+  },
+  {
+   "id": "cube",
+   "emoji": "🧊",
+   "title": "Apple's Power Mac G4 Cube",
+   "detail": "Launch price, 2000",
+   "price": 1799.0,
+   "fact": "It flopped within a year, but the Museum of Modern Art has one.",
+   "source": "https://en.wikipedia.org/wiki/Power_Mac_G4_Cube"
+  },
+  {
+   "id": "macportable",
+   "emoji": "🧳",
+   "title": "The first battery-powered Mac",
+   "detail": "Macintosh Portable, 1989",
+   "price": 5799.0,
+   "fact": "Its battery was the heavy lead-acid kind.",
+   "source": "https://en.wikipedia.org/wiki/Macintosh_Portable"
+  },
+  {
+   "id": "tam",
+   "emoji": "🎂",
+   "title": "Apple's Twentieth Anniversary Mac",
+   "detail": "Launch price, 1997",
+   "price": 7499.0,
+   "fact": "A year later, Apple cleared the last ones out for $1,995.",
+   "source": "https://en.wikipedia.org/wiki/Twentieth_Anniversary_Macintosh"
+  },
+  {
+   "id": "apple3",
+   "emoji": "🍏",
+   "title": "An Apple III computer",
+   "detail": "Cheapest version, 1980",
+   "price": 4340.0,
+   "fact": "Apple had to recall the first 14,000 machines.",
+   "source": "https://en.wikipedia.org/wiki/Apple_III"
+  },
+  {
+   "id": "iphonex",
+   "emoji": "📱",
+   "title": "An iPhone X, 64 GB",
+   "detail": "Launch price, 2017",
+   "price": 999.0,
+   "fact": "At the time, it was the priciest iPhone launch ever.",
+   "source": "https://en.wikipedia.org/wiki/iPhone_X"
+  },
+  {
+   "id": "startac",
+   "emoji": "📞",
+   "title": "Motorola's StarTAC flip phone",
+   "detail": "Launch price, 1996",
+   "price": 1000.0,
+   "fact": "It was the first notable clamshell mobile phone.",
+   "source": "https://en.wikipedia.org/wiki/Motorola_StarTAC"
+  },
+  {
+   "id": "simonphone",
+   "emoji": "📲",
+   "title": "The IBM Simon, an early smartphone",
+   "detail": "1994, without a contract",
+   "price": 1099.0,
+   "fact": "Its battery lasted about an hour. Around 50,000 were sold.",
+   "source": "https://en.wikipedia.org/wiki/IBM_Simon"
+  },
+  {
+   "id": "firephone",
+   "emoji": "🔥",
+   "title": "Amazon's Fire Phone",
+   "detail": "With a two-year contract, 2014",
+   "price": 199.0,
+   "fact": "It flopped, and the contract price was soon cut to 99 cents.",
+   "source": "https://en.wikipedia.org/wiki/Fire_Phone"
+  },
+  {
+   "id": "zune",
+   "emoji": "🎶",
+   "title": "Microsoft's first Zune player",
+   "detail": "Launch price, 2006",
+   "price": 249.95,
+   "fact": "Microsoft gave up on Zune players in 2011.",
+   "source": "https://en.wikipedia.org/wiki/Zune"
+  },
+  {
+   "id": "rio",
+   "emoji": "🎼",
+   "title": "An early MP3 player",
+   "detail": "Rio PMP300, 1998",
+   "price": 200.0,
+   "fact": "It held about 30 minutes of music, and the record industry took it to court.",
+   "source": "https://en.wikipedia.org/wiki/Rio_PMP300"
+  },
+  {
+   "id": "ampex",
+   "emoji": "📼",
+   "title": "The first hit videotape recorder",
+   "detail": "Ampex VRX-1000, 1956",
+   "price": 50000.0,
+   "fact": "A 90-minute reel of tape cost another $300.",
+   "source": "https://en.wikipedia.org/wiki/VHS"
+  },
+  {
+   "id": "cdp101",
+   "emoji": "💿",
+   "title": "The first CD player",
+   "detail": "Sony CDP-101, Japan, 1982",
+   "price": 730.0,
+   "fact": "The first launch was only in Japan.",
+   "source": "https://en.wikipedia.org/wiki/Sony_CDP-101"
+  },
+  {
+   "id": "brownie",
+   "emoji": "📷",
+   "title": "A Kodak Brownie camera",
+   "detail": "Original price, 1900",
+   "price": 1.0,
+   "fact": "The next model, in 1901, cost $2 and was also a huge success.",
+   "source": "https://en.wikipedia.org/wiki/Brownie_(camera)"
+  },
+  {
+   "id": "dcs100",
+   "emoji": "📸",
+   "title": "The first digital SLR camera",
+   "detail": "Kodak DCS 100, 1991",
+   "price": 20000.0,
+   "fact": "Kodak sold just 987 of them.",
+   "source": "https://en.wikipedia.org/wiki/Kodak_DCS_100"
+  },
+  {
+   "id": "quicktake",
+   "emoji": "🖼️",
+   "title": "Apple's own digital camera",
+   "detail": "QuickTake 100, 1994",
+   "price": 749.0,
+   "fact": "Its best photos were only 640 by 480 pixels.",
+   "source": "https://en.wikipedia.org/wiki/Apple_QuickTake"
+  },
+  {
+   "id": "swinger",
+   "emoji": "🎞️",
+   "title": "A Polaroid Swinger camera",
+   "detail": "Store price, 1965",
+   "price": 19.95,
+   "fact": "It was the first truly inexpensive instant camera.",
+   "source": "https://en.wikipedia.org/wiki/Polaroid_Swinger"
+  },
+  {
+   "id": "pulsar",
+   "emoji": "⌚",
+   "title": "The first electronic digital watch",
+   "detail": "Pulsar, in 18-carat gold, 1972",
+   "price": 2100.0,
+   "fact": "James Bond wore the next model in Live and Let Die.",
+   "source": "https://en.wikipedia.org/wiki/Pulsar_(watch)"
+  },
+  {
+   "id": "astron",
+   "emoji": "🕰️",
+   "title": "The first quartz wristwatch",
+   "detail": "Seiko Astron, 1969",
+   "price": 1250.0,
+   "fact": "That was about the price of a medium-sized car.",
+   "source": "https://en.wikipedia.org/wiki/Astron_(wristwatch)"
+  },
+  {
+   "id": "spacepen",
+   "emoji": "🖊️",
+   "title": "One of NASA's Space Pens",
+   "detail": "NASA's bulk price, 1967",
+   "price": 2.95,
+   "fact": "Developing its ink cost inventor Paul Fisher around $1 million.",
+   "source": "https://en.wikipedia.org/wiki/Space_Pen"
+  },
+  {
+   "id": "rocketpen",
+   "emoji": "🖋️",
+   "title": "A hit new gadget: the ballpoint pen",
+   "detail": "Gimbels, New York, 1945",
+   "price": 12.5,
+   "fact": "Within three years, the same pen cost 50 cents.",
+   "source": "https://en.wikipedia.org/wiki/Reynolds_International_Pen_Company"
+  },
+  {
+   "id": "snuggie",
+   "emoji": "🧣",
+   "title": "A Snuggie",
+   "detail": "Original price for one",
+   "price": 14.95,
+   "fact": "It was later sold in sets of two for $19.95.",
+   "source": "https://en.wikipedia.org/wiki/Snuggie"
+  },
+  {
+   "id": "chromecast",
+   "emoji": "📺",
+   "title": "The first Google Chromecast",
+   "detail": "Launch price, 2013",
+   "price": 35.0,
+   "fact": "At launch it worked with just four apps.",
+   "source": "https://en.wikipedia.org/wiki/Chromecast"
+  },
+  {
+   "id": "iamrich",
+   "emoji": "💎",
+   "title": "The \"I Am Rich\" iPhone app",
+   "detail": "App Store, 2008",
+   "price": 999.99,
+   "fact": "All it did was show a glowing red gem. Eight people bought it.",
+   "source": "https://en.wikipedia.org/wiki/I_Am_Rich"
+  },
+  {
+   "id": "moviepass",
+   "emoji": "🎟️",
+   "title": "A month of movies with MoviePass",
+   "detail": "Monthly price after the big cut",
+   "price": 9.95,
+   "fact": "More than three million people joined. The service shut down in 2019.",
+   "source": "https://en.wikipedia.org/wiki/MoviePass"
+  },
+  {
+   "id": "xerox914",
+   "emoji": "🖨️",
+   "title": "The first hit office copier",
+   "detail": "Xerox 914, to buy",
+   "price": 27500.0,
+   "fact": "You could also rent one for $25 a month, plus 10 cents a copy.",
+   "source": "https://en.wikipedia.org/wiki/Xerox_914"
+  },
+  {
+   "id": "nexusq",
+   "emoji": "🔮",
+   "title": "Google's Nexus Q media player",
+   "detail": "Pre-order price, 2012",
+   "price": 300.0,
+   "fact": "Its launch was put off, then quietly shelved.",
+   "source": "https://en.wikipedia.org/wiki/Nexus_Q"
+  },
+  {
+   "id": "hololens",
+   "emoji": "🥽",
+   "title": "Microsoft's HoloLens headset",
+   "detail": "Developer version, 2016",
+   "price": 3000.0,
+   "fact": "A version for businesses cost $5,000.",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_HoloLens"
+  },
+  {
+   "id": "pixelsense",
+   "emoji": "🖲️",
+   "title": "Microsoft's touchscreen table",
+   "detail": "Starting price, 2008",
+   "price": 10000.0,
+   "fact": "It was first called the Microsoft Surface.",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PixelSense"
+  },
+  {
+   "id": "steelbattalion",
+   "emoji": "🤖",
+   "title": "An Xbox game with a giant controller",
+   "detail": "Steel Battalion",
+   "price": 200.0,
+   "fact": "The controller had 44 input points, two joysticks and three foot pedals.",
+   "source": "https://en.wikipedia.org/wiki/Steel_Battalion"
+  },
+  {
+   "id": "windows1",
+   "emoji": "🪟",
+   "title": "The very first Windows",
+   "detail": "Windows 1.0, US price, 1985",
+   "price": 99.0,
+   "fact": "The next version followed in May 1986.",
+   "source": "https://en.wikipedia.org/wiki/Windows_1.0"
+  },
+  {
+   "id": "encarta",
+   "emoji": "📚",
+   "title": "Microsoft's Encarta encyclopedia",
+   "detail": "Launch price, 1993",
+   "price": 395.0,
+   "fact": "The price soon dropped to $99.",
+   "source": "https://en.wikipedia.org/wiki/Encarta"
+  },
+  {
+   "id": "gbcamera",
+   "emoji": "🤳",
+   "title": "A Game Boy Camera",
+   "detail": "US launch price, 1998",
+   "price": 49.95,
+   "fact": "In Japan it was called the Pocket Camera.",
+   "source": "https://en.wikipedia.org/wiki/Game_Boy_Camera"
+  },
+  {
+   "id": "altairbasic",
+   "emoji": "💾",
+   "title": "Microsoft's very first product",
+   "detail": "4K version of Altair BASIC, 1975",
+   "price": 150.0,
+   "fact": "Back then the company was called Micro-Soft.",
+   "source": "https://en.wikipedia.org/wiki/Altair_BASIC"
+  },
+  {
+   "id": "ts1000",
+   "emoji": "⌨️",
+   "title": "A Timex Sinclair 1000",
+   "detail": "US launch price, 1982",
+   "price": 99.95,
+   "fact": "It was the cheapest home computer at the time.",
+   "source": "https://en.wikipedia.org/wiki/Timex_Sinclair_1000"
+  },
+  {
+   "id": "pet",
+   "emoji": "🐈",
+   "title": "A Commodore PET computer",
+   "detail": "Launch price, 1977",
+   "price": 795.0,
+   "fact": "The screen, keyboard and computer all came in a single case.",
+   "source": "https://en.wikipedia.org/wiki/Commodore_PET"
+  },
+  {
+   "id": "vic20",
+   "emoji": "🖥️",
+   "title": "A Commodore VIC-20",
+   "detail": "Launch price",
+   "price": 299.95,
+   "fact": "It was the first computer to sell one million units.",
+   "source": "https://en.wikipedia.org/wiki/VIC-20"
+  },
+  {
+   "id": "ti994",
+   "emoji": "🖥️",
+   "title": "A Texas Instruments TI-99/4",
+   "detail": "Launch price, 1979",
+   "price": 1150.0,
+   "fact": "By 1983 its follow-up was selling for under $100.",
+   "source": "https://en.wikipedia.org/wiki/TI-99%2F4A"
+  },
+  {
+   "id": "pcjr",
+   "emoji": "🖥️",
+   "title": "An IBM PCjr with a disk drive",
+   "detail": "Launch price, 1984",
+   "price": 1269.0,
+   "fact": "It came with a wireless keyboard.",
+   "source": "https://en.wikipedia.org/wiki/IBM_PCjr"
+  },
+  {
+   "id": "compaq",
+   "emoji": "💼",
+   "title": "A Compaq Portable computer",
+   "detail": "Launch price, 1983",
+   "price": 2995.0,
+   "fact": "It was \"portable\" at 28 pounds.",
+   "source": "https://en.wikipedia.org/wiki/Compaq_Portable"
+  },
+  {
+   "id": "xeroxstar",
+   "emoji": "🖱️",
+   "title": "A Xerox Star computer",
+   "detail": "Launch price, 1981",
+   "price": 16595.0,
+   "fact": "It already had a mouse, windows, icons and folders.",
+   "source": "https://en.wikipedia.org/wiki/Xerox_Star"
+  },
+  {
+   "id": "kenbak",
+   "emoji": "💡",
+   "title": "A Kenbak-1 computer",
+   "detail": "Launch price, 1971",
+   "price": 750.0,
+   "fact": "Some museums call it the first personal computer. Fewer than 50 were built.",
+   "source": "https://en.wikipedia.org/wiki/Kenbak-1"
+  },
+  {
+   "id": "amiga",
+   "emoji": "🎨",
+   "title": "The first Amiga computer",
+   "detail": "Launch price, 1985",
+   "price": 1295.0,
+   "fact": "Andy Warhol and Debbie Harry appeared at its launch party.",
+   "source": "https://en.wikipedia.org/wiki/Amiga_1000"
+  },
+  {
+   "id": "atarist",
+   "emoji": "🎹",
+   "title": "An Atari ST with a mono screen",
+   "detail": "Launch price, 1985",
+   "price": 799.99,
+   "fact": "Musicians loved it for its built-in MIDI ports.",
+   "source": "https://en.wikipedia.org/wiki/Atari_ST"
+  },
+  {
+   "id": "grid",
+   "emoji": "👩‍🚀",
+   "title": "The first clamshell laptop",
+   "detail": "GRiD Compass, 1982",
+   "price": 8150.0,
+   "fact": "Astronauts used it aboard the Space Shuttle.",
+   "source": "https://en.wikipedia.org/wiki/Grid_Compass"
+  },
+  {
+   "id": "trs100",
+   "emoji": "📓",
+   "title": "A TRS-80 Model 100 portable",
+   "detail": "8K version, 1983",
+   "price": 1099.0,
+   "fact": "It ran for up to 20 hours on four AA batteries.",
+   "source": "https://en.wikipedia.org/wiki/TRS-80_Model_100"
+  },
+  {
+   "id": "olpc",
+   "emoji": "💚",
+   "title": "The famous \"$100 laptop\" for kids",
+   "detail": "Actual starting price, 2006",
+   "price": 188.0,
+   "fact": "The plan was to reach $100 by 2008.",
+   "source": "https://en.wikipedia.org/wiki/OLPC_XO"
+  },
+  {
+   "id": "ibm5100",
+   "emoji": "🏋️",
+   "title": "IBM's first portable computer",
+   "detail": "IBM 5100, cheapest version, 1975",
+   "price": 8975.0,
+   "fact": "It weighed about 55 pounds.",
+   "source": "https://en.wikipedia.org/wiki/IBM_5100"
+  },
+  {
+   "id": "eniac",
+   "emoji": "🧮",
+   "title": "Building the ENIAC computer",
+   "detail": "Finished in the 1940s",
+   "price": 487000.0,
+   "fact": "It used 18,000 vacuum tubes, and the press called it a \"Giant Brain\".",
+   "source": "https://en.wikipedia.org/wiki/ENIAC"
+  },
+  {
+   "id": "ibm1401",
+   "emoji": "🏢",
+   "title": "A month with an IBM 1401 computer",
+   "detail": "Cheapest rent, 1959",
+   "price": 2500.0,
+   "fact": "It was made for ordinary businesses, not scientists.",
+   "source": "https://en.wikipedia.org/wiki/IBM_1401"
+  },
+  {
+   "id": "ramac",
+   "emoji": "💽",
+   "title": "A month with the first hard drive",
+   "detail": "IBM 305 RAMAC rent, 1956",
+   "price": 3200.0,
+   "fact": "It weighed over a ton and stored 5 million characters.",
+   "source": "https://en.wikipedia.org/wiki/IBM_305_RAMAC"
+  },
+  {
+   "id": "pdp1",
+   "emoji": "👾",
+   "title": "A PDP-1 computer",
+   "detail": "Launch price, 1959",
+   "price": 120000.0,
+   "fact": "One of the first video games, Spacewar!, was written on it.",
+   "source": "https://en.wikipedia.org/wiki/PDP-1"
+  },
+  {
+   "id": "pdp8",
+   "emoji": "🖥️",
+   "title": "A PDP-8 minicomputer",
+   "detail": "Launch price, 1965",
+   "price": 18500.0,
+   "fact": "It was the first minicomputer sold for under $20,000.",
+   "source": "https://en.wikipedia.org/wiki/PDP-8"
+  },
+  {
+   "id": "cdc6600",
+   "emoji": "⚡",
+   "title": "The fastest computer of the 1960s",
+   "detail": "CDC 6600, 1964",
+   "price": 2370000.0,
+   "fact": "It held the speed record until 1969.",
+   "source": "https://en.wikipedia.org/wiki/CDC_6600"
+  },
+  {
+   "id": "frontier",
+   "emoji": "🧠",
+   "title": "The Frontier supercomputer",
+   "detail": "Estimated cost to build",
+   "price": 600000000.0,
+   "fact": "It was the world's first exascale supercomputer.",
+   "source": "https://en.wikipedia.org/wiki/Frontier_(supercomputer)"
+  },
+  {
+   "id": "roadrunner",
+   "emoji": "🏃",
+   "title": "The Roadrunner supercomputer",
+   "detail": "Los Alamos lab, 2008",
+   "price": 100000000.0,
+   "fact": "It was the first computer to keep up a speed of one petaflop.",
+   "source": "https://en.wikipedia.org/wiki/IBM_Roadrunner"
+  },
+  {
+   "id": "hp65",
+   "emoji": "🔢",
+   "title": "A programmable pocket calculator",
+   "detail": "HP-65, 1974",
+   "price": 795.0,
+   "fact": "Astronauts carried two of them on the 1975 Apollo-Soyuz flight.",
+   "source": "https://en.wikipedia.org/wiki/HP-65"
+  },
+  {
+   "id": "hp9100",
+   "emoji": "🧾",
+   "title": "A desktop calculator from the 1960s",
+   "detail": "HP 9100A",
+   "price": 4900.0,
+   "fact": "Its ad was one of the first to use the words \"personal computer\".",
+   "source": "https://en.wikipedia.org/wiki/Hewlett-Packard_9100A"
+  },
+  {
+   "id": "curta",
+   "emoji": "⚙️",
+   "title": "A hand-cranked pocket calculator",
+   "detail": "Curta Type I, US price",
+   "price": 125.0,
+   "fact": "Its inventor worked on the design while held in a concentration camp.",
+   "source": "https://en.wikipedia.org/wiki/Curta"
+  },
+  {
+   "id": "snes",
+   "emoji": "🎮",
+   "title": "A Super Nintendo",
+   "detail": "US launch price, 1991",
+   "price": 199.0,
+   "fact": "It was the best-selling console of its generation.",
+   "source": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System"
+  },
+  {
+   "id": "genesis",
+   "emoji": "🦔",
+   "title": "A Sega Genesis",
+   "detail": "US launch price, 1989",
+   "price": 189.0,
+   "fact": "Sonic the Hedgehog became its best-selling game.",
+   "source": "https://en.wikipedia.org/wiki/Sega_Genesis"
+  },
+  {
+   "id": "dreamcast",
+   "emoji": "🌀",
+   "title": "A Sega Dreamcast",
+   "detail": "US launch price, 1999",
+   "price": 199.0,
+   "fact": "It was the last home console Sega made.",
+   "source": "https://en.wikipedia.org/wiki/Dreamcast"
+  },
+  {
+   "id": "gamecube",
+   "emoji": "🟪",
+   "title": "A Nintendo GameCube",
+   "detail": "US launch price, 2001",
+   "price": 199.0,
+   "fact": "About 21.74 million were sold.",
+   "source": "https://en.wikipedia.org/wiki/GameCube"
+  },
+  {
+   "id": "switch",
+   "emoji": "🕹️",
+   "title": "The first Nintendo Switch",
+   "detail": "US launch price, 2017",
+   "price": 299.99,
+   "fact": "It became Nintendo's best-selling console.",
+   "source": "https://en.wikipedia.org/wiki/Nintendo_Switch"
+  },
+  {
+   "id": "psp",
+   "emoji": "🎮",
+   "title": "A PlayStation Portable",
+   "detail": "US launch price, 2005",
+   "price": 249.99,
+   "fact": "It played games on small discs called UMDs.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_Portable"
+  },
+  {
+   "id": "wiiu",
+   "emoji": "📟",
+   "title": "A Wii U Basic Set",
+   "detail": "US launch price, 2012",
+   "price": 299.99,
+   "fact": "It is Nintendo's lowest-selling home console, apart from the Virtual Boy.",
+   "source": "https://en.wikipedia.org/wiki/Wii_U"
+  },
+  {
+   "id": "xbox360",
+   "emoji": "💚",
+   "title": "An Xbox 360 with a 20 GB drive",
+   "detail": "US launch price, 2005",
+   "price": 399.0,
+   "fact": "So many failed that the error light was called the Red Ring of Death.",
+   "source": "https://en.wikipedia.org/wiki/Xbox_360"
+  },
+  {
+   "id": "gba",
+   "emoji": "🕹️",
+   "title": "A Game Boy Advance",
+   "detail": "US launch price, 2001",
+   "price": 99.99,
+   "fact": "The Game Boy Advance family sold 81.51 million.",
+   "source": "https://en.wikipedia.org/wiki/Game_Boy_Advance"
+  },
+  {
+   "id": "threeds",
+   "emoji": "👓",
+   "title": "A Nintendo 3DS",
+   "detail": "US launch price, 2011",
+   "price": 249.99,
+   "fact": "Sales were so slow that Nintendo cut it to $169.99 within six months.",
+   "source": "https://en.wikipedia.org/wiki/Nintendo_3DS"
+  },
+  {
+   "id": "gamegear",
+   "emoji": "🔋",
+   "title": "A Sega Game Gear",
+   "detail": "US launch price, 1991",
+   "price": 149.99,
+   "fact": "It drained six AA batteries in three to five hours.",
+   "source": "https://en.wikipedia.org/wiki/Game_Gear"
+  },
+  {
+   "id": "steamdeck",
+   "emoji": "♨️",
+   "title": "The cheapest Steam Deck",
+   "detail": "Launch price, 2022",
+   "price": 399.0,
+   "fact": "It runs on Linux, the free operating system.",
+   "source": "https://en.wikipedia.org/wiki/Steam_Deck"
+  },
+  {
+   "id": "ngage",
+   "emoji": "🌮",
+   "title": "Nokia's N-Gage game phone",
+   "detail": "Launch price, 2003",
+   "price": 299.0,
+   "fact": "People called it the \"taco phone\" because of its shape.",
+   "source": "https://en.wikipedia.org/wiki/N-Gage_(device)"
+  },
+  {
+   "id": "vectrex",
+   "emoji": "📐",
+   "title": "A Vectrex console with its own screen",
+   "detail": "Launch price, 1982",
+   "price": 199.0,
+   "fact": "Its maker, Milton Bradley, said it lost $31.6 million on it.",
+   "source": "https://en.wikipedia.org/wiki/Vectrex"
+  },
+  {
+   "id": "channelf",
+   "emoji": "📺",
+   "title": "The first console with game cartridges",
+   "detail": "Fairchild Channel F, 1976",
+   "price": 169.95,
+   "fact": "The F stood for \"Fun\".",
+   "source": "https://en.wikipedia.org/wiki/Fairchild_Channel_F"
+  },
+  {
+   "id": "ps2",
+   "emoji": "💿",
+   "title": "A PlayStation 2",
+   "detail": "US launch price, 2000",
+   "price": 299.0,
+   "fact": "It is the best-selling console of all time, at 160 million.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_2"
+  },
+  {
+   "id": "ps4",
+   "emoji": "🎮",
+   "title": "A PlayStation 4",
+   "detail": "US launch price, 2013",
+   "price": 399.99,
+   "fact": "About 117 million were shipped.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_4"
+  },
+  {
+   "id": "ps5",
+   "emoji": "🎮",
+   "title": "A PlayStation 5 with a disc drive",
+   "detail": "US launch price, 2020",
+   "price": 499.0,
+   "fact": "A version without the disc drive cost $399.",
+   "source": "https://en.wikipedia.org/wiki/PlayStation_5"
+  },
+  {
+   "id": "xboxone",
+   "emoji": "🟢",
+   "title": "The first Xbox One",
+   "detail": "US launch price, 2013",
+   "price": 499.0,
+   "fact": "The price included a Kinect sensor.",
+   "source": "https://en.wikipedia.org/wiki/Xbox_One"
+  },
+  {
+   "id": "segacd",
+   "emoji": "📀",
+   "title": "A Sega CD add-on",
+   "detail": "US launch price, 1992",
+   "price": 299.0,
+   "fact": "Only 2.24 million were sold.",
+   "source": "https://en.wikipedia.org/wiki/Sega_CD"
+  },
+  {
+   "id": "sega32x",
+   "emoji": "🍄",
+   "title": "A Sega 32X add-on",
+   "detail": "US launch price, 1994",
+   "price": 159.99,
+   "fact": "It was called the \"poor man's entry into next generation games\".",
+   "source": "https://en.wikipedia.org/wiki/32X"
+  },
+  {
+   "id": "playdate",
+   "emoji": "🟡",
+   "title": "A Playdate, the console with a crank",
+   "detail": "Launch price, 2022",
+   "price": 179.0,
+   "fact": "Its small screen only shows black and white.",
+   "source": "https://en.wikipedia.org/wiki/Playdate_(console)"
+  },
+  {
+   "id": "gamecom",
+   "emoji": "📟",
+   "title": "Tiger's Game.com handheld",
+   "detail": "US launch price, 1997",
+   "price": 69.95,
+   "fact": "It had a touchscreen, but fewer than 300,000 were sold.",
+   "source": "https://en.wikipedia.org/wiki/Game.com"
+  },
+  {
+   "id": "ouya",
+   "emoji": "📦",
+   "title": "An Ouya console",
+   "detail": "Launch price, 2013",
+   "price": 99.0,
+   "fact": "It started as a Kickstarter project. Around 200,000 were sold.",
+   "source": "https://en.wikipedia.org/wiki/Ouya"
+  },
+  {
+   "id": "kinect",
+   "emoji": "🕺",
+   "title": "A Kinect sensor for the Xbox 360",
+   "detail": "Launch price, 2010",
+   "price": 149.99,
+   "fact": "It sold 8 million in 60 days, a Guinness World Record.",
+   "source": "https://en.wikipedia.org/wiki/Kinect"
+  },
+  {
+   "id": "mastersys",
+   "emoji": "🕶️",
+   "title": "A Sega Master System",
+   "detail": "US launch price, 1986",
+   "price": 200.0,
+   "fact": "You could buy 3-D glasses for it.",
+   "source": "https://en.wikipedia.org/wiki/Master_System"
+  },
+  {
+   "id": "intelli",
+   "emoji": "🎛️",
+   "title": "An Intellivision console",
+   "detail": "Launch price, 1979",
+   "price": 275.0,
+   "fact": "It was first shown as part of a planned home computer.",
+   "source": "https://en.wikipedia.org/wiki/Intellivision"
+  },
+  {
+   "id": "cdi",
+   "emoji": "📀",
+   "title": "A Philips CD-i player",
+   "detail": "Price at release, 1991",
+   "price": 1000.0,
+   "fact": "Its Zelda games are widely thought to be poor quality.",
+   "source": "https://en.wikipedia.org/wiki/Philips_CD-i"
+  },
+  {
+   "id": "tgcd",
+   "emoji": "💿",
+   "title": "A CD drive for the TurboGrafx-16",
+   "detail": "US launch price",
+   "price": 399.99,
+   "fact": "At that price, it came without any games.",
+   "source": "https://en.wikipedia.org/wiki/TurboGrafx-16"
+  },
+  {
+   "id": "tr808",
+   "emoji": "🥁",
+   "title": "A Roland TR-808 drum machine",
+   "detail": "Launch price, 1980",
+   "price": 1195.0,
+   "fact": "You can hear it on Marvin Gaye's \"Sexual Healing\".",
+   "source": "https://en.wikipedia.org/wiki/Roland_TR-808"
+  },
+  {
+   "id": "tb303",
+   "emoji": "🎛️",
+   "title": "A Roland TB-303 bass synth",
+   "detail": "US launch price, 1981",
+   "price": 395.0,
+   "fact": "It was a flop, and was dropped in 1984.",
+   "source": "https://en.wikipedia.org/wiki/Roland_TB-303"
+  },
+  {
+   "id": "esquire",
+   "emoji": "🎸",
+   "title": "One of the first Fender Esquire guitars",
+   "detail": "Launch price, 1950",
+   "price": 139.95,
+   "fact": "Fewer than fifty of that first version were made.",
+   "source": "https://en.wikipedia.org/wiki/Fender_Telecaster"
+  },
+  {
+   "id": "dx7",
+   "emoji": "🎹",
+   "title": "A Yamaha DX7 synthesizer",
+   "detail": "US launch price, 1983",
+   "price": 1995.0,
+   "fact": "It was the first successful digital synthesizer.",
+   "source": "https://en.wikipedia.org/wiki/Yamaha_DX7"
+  },
+  {
+   "id": "fairlight",
+   "emoji": "🎹",
+   "title": "Stevie Wonder's Fairlight synthesizer",
+   "detail": "What each one cost, 1980",
+   "price": 27500.0,
+   "fact": "Herbie Hancock bought one too.",
+   "source": "https://en.wikipedia.org/wiki/Fairlight_CMI"
+  },
+  {
+   "id": "blackstrat",
+   "emoji": "🎸",
+   "title": "David Gilmour's Black Strat guitar",
+   "detail": "Auction, 2019",
+   "price": 3975000.0,
+   "fact": "Indianapolis Colts owner Jim Irsay bought it.",
+   "source": "https://en.wikipedia.org/wiki/Fender_Stratocaster"
+  },
+  {
+   "id": "trigger",
+   "emoji": "🐎",
+   "title": "Willie Nelson's guitar, Trigger",
+   "detail": "What he paid, 1969",
+   "price": 750.0,
+   "fact": "He bought it without seeing it, and named it after Roy Rogers' horse.",
+   "source": "https://en.wikipedia.org/wiki/Trigger_(guitar)"
+  },
+  {
+   "id": "blackie",
+   "emoji": "🖤",
+   "title": "Eric Clapton's guitar, Blackie",
+   "detail": "Auction, 2004",
+   "price": 959500.0,
+   "fact": "The money went to his Crossroads drug and alcohol clinic.",
+   "source": "https://en.wikipedia.org/wiki/Blackie_(guitar)"
+  },
+  {
+   "id": "hammerstrad",
+   "emoji": "🎻",
+   "title": "A violin nicknamed the Hammer",
+   "detail": "Stradivarius, auction, 2006",
+   "price": 3540000.0,
+   "fact": "It was made in 1707, and sold for far more than expected.",
+   "source": "https://en.wikipedia.org/wiki/Hammer_Stradivarius"
+  },
+  {
+   "id": "unplugged",
+   "emoji": "🎤",
+   "title": "Kurt Cobain's MTV Unplugged guitar",
+   "detail": "Auction, 2020",
+   "price": 6000000.0,
+   "fact": "The buyer was Peter Freedman of the microphone company Røde.",
+   "source": "https://en.wikipedia.org/wiki/MTV_Unplugged_in_New_York"
+  },
+  {
+   "id": "bleach",
+   "emoji": "🎙️",
+   "title": "Recording Nirvana's first album",
+   "detail": "Bleach, 30 hours of studio time",
+   "price": 606.17,
+   "fact": "Guitarist Jason Everman paid the bill. He's on the cover, but not on the record.",
+   "source": "https://en.wikipedia.org/wiki/Bleach_(Nirvana_album)"
+  },
+  {
+   "id": "nevermind",
+   "emoji": "👶",
+   "title": "Recording Nirvana's Nevermind",
+   "detail": "Studio budget, 1991",
+   "price": 65000.0,
+   "fact": "The band worked eight to ten hours a day.",
+   "source": "https://en.wikipedia.org/wiki/Nevermind"
+  },
+  {
+   "id": "chinese",
+   "emoji": "🌹",
+   "title": "Making Guns N' Roses' lost album",
+   "detail": "Chinese Democracy, 2008, estimate",
+   "price": 13000000.0,
+   "fact": "Recording began in 1998, ten years before it came out.",
+   "source": "https://en.wikipedia.org/wiki/Chinese_Democracy"
+  },
+  {
+   "id": "dylan",
+   "emoji": "✍️",
+   "title": "Bob Dylan's handwritten lyrics",
+   "detail": "\"Like a Rolling Stone\", auction, 2014",
+   "price": 2000000.0,
+   "fact": "It was a record for a pop song manuscript.",
+   "source": "https://en.wikipedia.org/wiki/Like_a_Rolling_Stone"
+  },
+  {
+   "id": "ringo",
+   "emoji": "🥁",
+   "title": "Ringo Starr's own White Album",
+   "detail": "Copy number 0000001, auction, 2015",
+   "price": 790000.0,
+   "fact": "It set a world record.",
+   "source": "https://en.wikipedia.org/wiki/The_Beatles_(album)"
+  },
+  {
+   "id": "lennonrolls",
+   "emoji": "🌼",
+   "title": "John Lennon's painted Rolls-Royce",
+   "detail": "Auction, 1985",
+   "price": 2299000.0,
+   "fact": "The tax office had argued it was worth no more than $100,000.",
+   "source": "https://en.wikipedia.org/wiki/John_Lennon's_psychedelic_Rolls-Royce"
+  },
+  {
+   "id": "atv",
+   "emoji": "🎼",
+   "title": "The rights to most Beatles songs",
+   "detail": "Bought by Michael Jackson, 1985",
+   "price": 47500000.0,
+   "fact": "He won because he could close the deal faster.",
+   "source": "https://en.wikipedia.org/wiki/Sony_Music_Publishing"
+  },
+  {
+   "id": "scream",
+   "emoji": "🛸",
+   "title": "Michael and Janet Jackson's Scream video",
+   "detail": "Reported cost, 1995",
+   "price": 7000000.0,
+   "fact": "It runs for 4 minutes and 47 seconds.",
+   "source": "https://en.wikipedia.org/wiki/Scream_(Michael_Jackson_and_Janet_Jackson_song)"
+  },
+  {
+   "id": "spidermusical",
+   "emoji": "🕷️",
+   "title": "The Spider-Man Broadway musical",
+   "detail": "Reported budget",
+   "price": 75000000.0,
+   "fact": "Several actors were hurt doing stunts.",
+   "source": "https://en.wikipedia.org/wiki/Spider-Man:_Turn_Off_the_Dark"
+  },
+  {
+   "id": "birthday",
+   "emoji": "🎂",
+   "title": "Wrongly charging for \"Happy Birthday\"",
+   "detail": "What Warner agreed to repay, 2016",
+   "price": 14000000.0,
+   "fact": "A judge had ruled that its claim to the song was invalid.",
+   "source": "https://en.wikipedia.org/wiki/Happy_Birthday_to_You"
+  },
+  {
+   "id": "lovinit",
+   "emoji": "🍟",
+   "title": "Singing McDonald's \"I'm Lovin' It\"",
+   "detail": "Paid to Justin Timberlake",
+   "price": 6000000.0,
+   "fact": "He later said he regretted the deal.",
+   "source": "https://en.wikipedia.org/wiki/I'm_Lovin'_It_(song)"
+  },
+  {
+   "id": "bertha",
+   "emoji": "🥁",
+   "title": "A giant bass drum called Big Bertha",
+   "detail": "What a Texas band leader paid",
+   "price": 1.0,
+   "fact": "It is eight feet across, and Texas claimed it was the world's largest.",
+   "source": "https://en.wikipedia.org/wiki/Big_Bertha_(drum)"
+  },
+  {
+   "id": "pinto",
+   "emoji": "🐎",
+   "title": "A new Ford Pinto",
+   "detail": "Launch price, 1970",
+   "price": 1850.0,
+   "fact": "The car also sold as the Mercury Bobcat.",
+   "source": "https://en.wikipedia.org/wiki/Ford_Pinto"
+  },
+  {
+   "id": "gremlin",
+   "emoji": "👹",
+   "title": "A new AMC Gremlin, two seats",
+   "detail": "Launch price, 1970",
+   "price": 1879.0,
+   "fact": "The one with a back seat cost a little more.",
+   "source": "https://en.wikipedia.org/wiki/AMC_Gremlin"
+  },
+  {
+   "id": "yugo",
+   "emoji": "🚗",
+   "title": "A new Yugo GV",
+   "detail": "US price, 1986",
+   "price": 3990.0,
+   "fact": "GV stood for \"Good Value\".",
+   "source": "https://en.wikipedia.org/wiki/Yugo"
+  },
+  {
+   "id": "duesenberg",
+   "emoji": "🎩",
+   "title": "A Duesenberg Model J, without a body",
+   "detail": "Price for the frame and engine",
+   "price": 8500.0,
+   "fact": "At the time, an average US doctor earned less than $3,000 a year.",
+   "source": "https://en.wikipedia.org/wiki/Duesenberg_Model_J"
+  },
+  {
+   "id": "veneno",
+   "emoji": "🐂",
+   "title": "A Lamborghini Veneno",
+   "detail": "Price new, 2013",
+   "price": 4000000.0,
+   "fact": "Just three coupés and nine roadsters were built.",
+   "source": "https://en.wikipedia.org/wiki/Lamborghini_Veneno"
+  },
+  {
+   "id": "trevita",
+   "emoji": "💠",
+   "title": "A Koenigsegg CCXR Trevita",
+   "detail": "Price new",
+   "price": 4800000.0,
+   "fact": "Boxer Floyd Mayweather owned one.",
+   "source": "https://en.wikipedia.org/wiki/Koenigsegg_CCX"
+  },
+  {
+   "id": "volt",
+   "emoji": "🔌",
+   "title": "The second Chevy Volt sold to the public",
+   "detail": "Charity auction, 2010",
+   "price": 225000.0,
+   "fact": "The bidding opened at $50,000.",
+   "source": "https://en.wikipedia.org/wiki/Chevrolet_Volt"
+  },
+  {
+   "id": "batmobile",
+   "emoji": "🦇",
+   "title": "The car that became the Batmobile",
+   "detail": "Lincoln Futura, bought in the 1960s",
+   "price": 1.0,
+   "fact": "Ford had spent about $250,000 building it as a show car.",
+   "source": "https://en.wikipedia.org/wiki/Batmobile"
+  },
+  {
+   "id": "db5",
+   "emoji": "🍸",
+   "title": "James Bond's Goldfinger car",
+   "detail": "Aston Martin DB5, auction, 2010",
+   "price": 4600000.0,
+   "fact": "In the books, Bond drove a DB Mark III.",
+   "source": "https://en.wikipedia.org/wiki/Aston_Martin_DB5"
+  },
+  {
+   "id": "porsche959",
+   "emoji": "🏁",
+   "title": "A Porsche 959",
+   "detail": "Price new",
+   "price": 225000.0,
+   "fact": "That was less than half of what each one cost to build.",
+   "source": "https://en.wikipedia.org/wiki/Porsche_959"
+  },
+  {
+   "id": "tomahawk",
+   "emoji": "🏍️",
+   "title": "A Dodge Tomahawk motorcycle",
+   "detail": "Neiman Marcus catalog",
+   "price": 555000.0,
+   "fact": "It has the V-10 engine from a Dodge Viper.",
+   "source": "https://en.wikipedia.org/wiki/Dodge_Tomahawk"
+  },
+  {
+   "id": "scarab",
+   "emoji": "🪲",
+   "title": "A Stout Scarab",
+   "detail": "Price new, 1930s",
+   "price": 5000.0,
+   "fact": "Some call it the world's first minivan.",
+   "source": "https://en.wikipedia.org/wiki/Stout_Scarab"
+  },
+  {
+   "id": "pontiac",
+   "emoji": "💨",
+   "title": "The GTO option on a new Pontiac",
+   "detail": "Added to a Tempest, 1964",
+   "price": 295.0,
+   "fact": "The GTO is credited with making muscle cars popular.",
+   "source": "https://en.wikipedia.org/wiki/Pontiac_GTO"
+  },
+  {
+   "id": "modela",
+   "emoji": "🚙",
+   "title": "A new Ford Model A Tudor",
+   "detail": "Price new, about 1928",
+   "price": 500.0,
+   "fact": "It came in gray, green or black.",
+   "source": "https://en.wikipedia.org/wiki/Ford_Model_A_(1927%E2%80%931931)"
+  },
+  {
+   "id": "timemachine",
+   "emoji": "⏱️",
+   "title": "Swapping the DeLorean for a Mustang",
+   "detail": "Ford's offer to Back to the Future",
+   "price": 75000.0,
+   "fact": "The writer's answer was that Doc Brown doesn't drive a Mustang.",
+   "source": "https://en.wikipedia.org/wiki/DeLorean_time_machine"
+  },
+  {
+   "id": "prius",
+   "emoji": "🌱",
+   "title": "A new Toyota Prius",
+   "detail": "US price, 2000",
+   "price": 19995.0,
+   "fact": "Toyota showed its first hybrid concept car in 1995.",
+   "source": "https://en.wikipedia.org/wiki/Toyota_Prius"
+  },
+  {
+   "id": "airstream",
+   "emoji": "🚐",
+   "title": "An Airstream Clipper trailer",
+   "detail": "Price new, 1936",
+   "price": 1200.0,
+   "fact": "It was the first Airstream with the famous shiny sausage shape.",
+   "source": "https://en.wikipedia.org/wiki/Airstream"
+  },
+  {
+   "id": "royale",
+   "emoji": "👑",
+   "title": "A Bugatti Royale, without a body",
+   "detail": "Price for the frame and engine",
+   "price": 30000.0,
+   "fact": "Bugatti planned to build 25. It made seven and sold three.",
+   "source": "https://en.wikipedia.org/wiki/Bugatti_Royale"
+  },
+  {
+   "id": "popeenzo",
+   "emoji": "✝️",
+   "title": "A Ferrari Enzo given to the Pope",
+   "detail": "Charity auction, 2005",
+   "price": 1100000.0,
+   "fact": "The Vatican sold it to raise money for charity.",
+   "source": "https://en.wikipedia.org/wiki/Ferrari_Enzo"
+  },
+  {
+   "id": "gullwing",
+   "emoji": "🕊️",
+   "title": "A Mercedes 300 SL with gullwing doors",
+   "detail": "US price, 1950s",
+   "price": 6820.0,
+   "fact": "The doors open upward, like wings.",
+   "source": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+  },
+  {
+   "id": "atlantic",
+   "emoji": "💙",
+   "title": "A Bugatti Atlantic",
+   "detail": "Bought by Peter Williamson",
+   "price": 59000.0,
+   "fact": "He kept it for 32 years. It later sold for about $30 million.",
+   "source": "https://en.wikipedia.org/wiki/Bugatti_Type_57"
+  },
+  {
+   "id": "mclarenf1",
+   "emoji": "🧡",
+   "title": "A McLaren F1",
+   "detail": "Auction, 2021",
+   "price": 20465000.0,
+   "fact": "Only 106 were ever made.",
+   "source": "https://en.wikipedia.org/wiki/McLaren_F1"
+  },
+  {
+   "id": "w196",
+   "emoji": "🏎️",
+   "title": "A Mercedes Grand Prix car from the 1950s",
+   "detail": "Auction, 2025",
+   "price": 53917370.0,
+   "fact": "A 1955 Mercedes coupé sold for even more in 2022.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_cars_sold_at_auction"
+  },
+  {
+   "id": "tucker",
+   "emoji": "💡",
+   "title": "The Tucker 48 car, as promised",
+   "detail": "Price first proposed",
+   "price": 1000.0,
+   "fact": "Tucker cars actually sold for closer to $4,000.",
+   "source": "https://en.wikipedia.org/wiki/Tucker_48"
+  },
+  {
+   "id": "cessna",
+   "emoji": "🛩️",
+   "title": "A new Cessna 172 airplane",
+   "detail": "Basic version, 1966",
+   "price": 12450.0,
+   "fact": "It has been called the most successful aircraft in history.",
+   "source": "https://en.wikipedia.org/wiki/Cessna_172"
+  },
+  {
+   "id": "b2",
+   "emoji": "🦇",
+   "title": "A B-2 stealth bomber",
+   "detail": "Average cost, with development",
+   "price": 2130000000.0,
+   "fact": "Only 21 were made.",
+   "source": "https://en.wikipedia.org/wiki/Northrop_B-2_Spirit"
+  },
+  {
+   "id": "a380",
+   "emoji": "✈️",
+   "title": "An Airbus A380 super-jumbo",
+   "detail": "Price, 2018",
+   "price": 445600000.0,
+   "fact": "It is allowed to carry up to 853 passengers.",
+   "source": "https://en.wikipedia.org/wiki/Airbus_A380"
+  },
+  {
+   "id": "sr71tire",
+   "emoji": "🛞",
+   "title": "One tire for an SR-71 Blackbird",
+   "detail": "The fastest jet's special tires",
+   "price": 2300.0,
+   "fact": "The rubber contained aluminum, and the tires were filled with nitrogen.",
+   "source": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+  },
+  {
+   "id": "fordcarrier",
+   "emoji": "⚓",
+   "title": "An aircraft carrier",
+   "detail": "USS Gerald R. Ford",
+   "price": 12800000000.0,
+   "fact": "Research and development cost another $4.7 billion.",
+   "source": "https://en.wikipedia.org/wiki/USS_Gerald_R._Ford"
+  },
+  {
+   "id": "sprucegoose",
+   "emoji": "🪵",
+   "title": "Howard Hughes' giant wooden plane",
+   "detail": "The \"Spruce Goose\", 1940s",
+   "price": 23000000.0,
+   "fact": "It is the largest seaplane ever built.",
+   "source": "https://en.wikipedia.org/wiki/Hughes_H-4_Hercules"
+  },
+  {
+   "id": "endeavour",
+   "emoji": "🚀",
+   "title": "Space Shuttle Endeavour",
+   "detail": "Cost to build",
+   "price": 1700000000.0,
+   "fact": "It replaced Challenger, and was partly built from spare parts.",
+   "source": "https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour"
+  },
+  {
+   "id": "apollo",
+   "emoji": "🌕",
+   "title": "NASA's Apollo Moon program",
+   "detail": "Total cost, reported in 1973",
+   "price": 25400000000.0,
+   "fact": "At its peak, it employed 400,000 people. Twelve walked on the Moon.",
+   "source": "https://en.wikipedia.org/wiki/Apollo_program"
+  },
+  {
+   "id": "perseverance",
+   "emoji": "🛰️",
+   "title": "NASA's Perseverance Mars rover",
+   "detail": "Whole mission, in 2020 dollars",
+   "price": 2900000000.0,
+   "fact": "It was built on the design of the older Curiosity rover.",
+   "source": "https://en.wikipedia.org/wiki/Curiosity_(rover)"
+  },
+  {
+   "id": "falconheavy",
+   "emoji": "🚗",
+   "title": "A Falcon Heavy rocket launch",
+   "detail": "Reusable, 2022",
+   "price": 97000000.0,
+   "fact": "Its first flight carried Elon Musk's own Tesla into space.",
+   "source": "https://en.wikipedia.org/wiki/Falcon_Heavy"
+  },
+  {
+   "id": "tito",
+   "emoji": "🧑‍🚀",
+   "title": "The first tourist trip to space",
+   "detail": "Paid by Dennis Tito, 2001",
+   "price": 20000000.0,
+   "fact": "He spent nearly eight days in orbit.",
+   "source": "https://en.wikipedia.org/wiki/Dennis_Tito"
+  },
+  {
+   "id": "lhc",
+   "emoji": "⚛️",
+   "title": "The Large Hadron Collider",
+   "detail": "Total budget",
+   "price": 9000000000.0,
+   "fact": "Scientists used it to find the Higgs boson in 2012.",
+   "source": "https://en.wikipedia.org/wiki/Large_Hadron_Collider"
+  },
+  {
+   "id": "manhattan",
+   "emoji": "💥",
+   "title": "The Manhattan Project",
+   "detail": "Total cost, 1940s",
+   "price": 2000000000.0,
+   "fact": "It employed nearly 130,000 people at its peak.",
+   "source": "https://en.wikipedia.org/wiki/Manhattan_Project"
+  },
+  {
+   "id": "b29",
+   "emoji": "🛫",
+   "title": "Building the B-29 bomber",
+   "detail": "Whole program, 1940s",
+   "price": 3000000000.0,
+   "fact": "It cost more than the atomic bomb project.",
+   "source": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress"
+  },
+  {
+   "id": "cassini",
+   "emoji": "🪐",
+   "title": "The Cassini mission to Saturn",
+   "detail": "Total cost",
+   "price": 3260000000.0,
+   "fact": "It also dropped a lander onto Saturn's moon Titan.",
+   "source": "https://en.wikipedia.org/wiki/Cassini%E2%80%93Huygens"
+  },
+  {
+   "id": "moonbuggy",
+   "emoji": "🌖",
+   "title": "NASA's Moon buggy project",
+   "detail": "Final cost, 1970s",
+   "price": 38000000.0,
+   "fact": "The first contract was for $19 million.",
+   "source": "https://en.wikipedia.org/wiki/Lunar_Roving_Vehicle"
+  },
+  {
+   "id": "dart",
+   "emoji": "☄️",
+   "title": "Crashing a spacecraft into an asteroid",
+   "detail": "NASA's DART mission, 2022",
+   "price": 330000000.0,
+   "fact": "It worked: the asteroid's orbit got 32 minutes shorter.",
+   "source": "https://en.wikipedia.org/wiki/Double_Asteroid_Redirection_Test"
+  },
+  {
+   "id": "mangalyaan",
+   "emoji": "🔴",
+   "title": "India's first mission to Mars",
+   "detail": "Launched 2013",
+   "price": 73000000.0,
+   "fact": "It was the cheapest Mars mission so far.",
+   "source": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission"
+  },
+  {
+   "id": "mustangplane",
+   "emoji": "🛩️",
+   "title": "A P-51 Mustang fighter plane",
+   "detail": "Wartime cost, 1940s",
+   "price": 51000.0,
+   "fact": "After the war, hundreds were sold for a token one dollar.",
+   "source": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang"
+  },
+  {
+   "id": "liberty",
+   "emoji": "🚢",
+   "title": "Suggesting a name for a wartime ship",
+   "detail": "War bonds you had to raise",
+   "price": 2000000.0,
+   "fact": "Any group that raised that much could propose a Liberty ship's name.",
+   "source": "https://en.wikipedia.org/wiki/Liberty_ship"
+  },
+  {
+   "id": "hindenburg",
+   "emoji": "🎈",
+   "title": "A ticket on the Hindenburg airship",
+   "detail": "Germany to the US, one way",
+   "price": 400.0,
+   "fact": "It had a smoking room, pressurized to keep hydrogen out.",
+   "source": "https://en.wikipedia.org/wiki/LZ_129_Hindenburg"
+  },
+  {
+   "id": "airboat",
+   "emoji": "🌊",
+   "title": "A seat on the first airline",
+   "detail": "St. Petersburg to Tampa, 1914",
+   "price": 5.0,
+   "fact": "The very first ticket was auctioned for $400.",
+   "source": "https://en.wikipedia.org/wiki/St._Petersburg%E2%80%93Tampa_Airboat_Line"
+  },
+  {
+   "id": "clipper",
+   "emoji": "🛥️",
+   "title": "New York to Southampton by flying boat",
+   "detail": "Pan Am Clipper, round trip, 1939",
+   "price": 675.0,
+   "fact": "It landed on water, because it was a giant seaplane.",
+   "source": "https://en.wikipedia.org/wiki/Boeing_314_Clipper"
+  },
+  {
+   "id": "axiom",
+   "emoji": "👨‍🚀",
+   "title": "A private trip to the space station",
+   "detail": "Axiom Mission 1, per seat, 2022",
+   "price": 55000000.0,
+   "fact": "Three paying customers flew with a former NASA astronaut.",
+   "source": "https://en.wikipedia.org/wiki/Axiom_Mission_1"
+  },
+  {
+   "id": "spacetoilet",
+   "emoji": "🚽",
+   "title": "NASA's new space toilet",
+   "detail": "Built for the space station, 2020",
+   "price": 23000000.0,
+   "fact": "It is officially called the Universal Waste Management System.",
+   "source": "https://en.wikipedia.org/wiki/Space_toilet"
+  },
+  {
+   "id": "wrightflyer",
+   "emoji": "🪁",
+   "title": "The US Army's first airplane",
+   "detail": "Bought from the Wright brothers, 1909",
+   "price": 30000.0,
+   "fact": "It was the first military airplane in the world to enter service.",
+   "source": "https://en.wikipedia.org/wiki/Wright_Military_Flyer"
+  },
+  {
+   "id": "ironsides",
+   "emoji": "⛵",
+   "title": "Building the USS Constitution",
+   "detail": "Cost, 1790s",
+   "price": 302718.0,
+   "fact": "Nicknamed \"Old Ironsides\", it is still a commissioned Navy ship.",
+   "source": "https://en.wikipedia.org/wiki/USS_Constitution"
+  },
+  {
+   "id": "monitor",
+   "emoji": "🔩",
+   "title": "Building the ironclad USS Monitor",
+   "detail": "Cost, 1861",
+   "price": 275000.0,
+   "fact": "It is famous for fighting the Confederate ironclad CSS Virginia.",
+   "source": "https://en.wikipedia.org/wiki/USS_Monitor"
+  },
+  {
+   "id": "queenmary",
+   "emoji": "🛳️",
+   "title": "The ocean liner Queen Mary",
+   "detail": "Bought by Long Beach, 1967",
+   "price": 3450000.0,
+   "fact": "The city still owns it.",
+   "source": "https://en.wikipedia.org/wiki/RMS_Queen_Mary"
+  },
+  {
+   "id": "trieste",
+   "emoji": "🐙",
+   "title": "The submarine Trieste",
+   "detail": "Bought by the US Navy, 1958",
+   "price": 267000.0,
+   "fact": "In 1960, it was the first to take people to the deepest spot in the ocean.",
+   "source": "https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)"
+  },
+  {
+   "id": "speedmaster",
+   "emoji": "🌙",
+   "title": "A watch from the Apollo 17 mission",
+   "detail": "Omega Speedmaster, auction, 2009",
+   "price": 23000.0,
+   "fact": "Astronaut Ronald Evans used it in an experiment in orbit around the Moon.",
+   "source": "https://en.wikipedia.org/wiki/Omega_Speedmaster"
+  },
+  {
+   "id": "orteig",
+   "emoji": "🥪",
+   "title": "The prize for flying New York to Paris",
+   "detail": "Won by Charles Lindbergh, 1927",
+   "price": 25000.0,
+   "fact": "Raymond Orteig, a New York hotel owner, put up the money.",
+   "source": "https://en.wikipedia.org/wiki/Orteig_Prize"
+  },
+  {
+   "id": "xprize",
+   "emoji": "🏆",
+   "title": "The prize for a private spaceship",
+   "detail": "Ansari X Prize, 2004",
+   "price": 10000000.0,
+   "fact": "The winner was SpaceShipOne.",
+   "source": "https://en.wikipedia.org/wiki/Ansari_X_Prize"
+  },
+  {
+   "id": "gadsden",
+   "emoji": "🌵",
+   "title": "The Gadsden Purchase",
+   "detail": "Land from Mexico, 1850s",
+   "price": 10000000.0,
+   "fact": "It is now part of Arizona and New Mexico.",
+   "source": "https://en.wikipedia.org/wiki/Gadsden_Purchase"
+  },
+  {
+   "id": "virginislands",
+   "emoji": "🏝️",
+   "title": "The US Virgin Islands",
+   "detail": "Bought from Denmark, 1917",
+   "price": 25000000.0,
+   "fact": "The US paid in gold.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_the_Danish_West_Indies"
+  },
+  {
+   "id": "philippines",
+   "emoji": "🌺",
+   "title": "The Philippines",
+   "detail": "Paid by the US to Spain, 1898",
+   "price": 20000000.0,
+   "fact": "It was part of the deal that ended the Spanish-American War.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1898)"
+  },
+  {
+   "id": "greenland",
+   "emoji": "🧊",
+   "title": "Buying Greenland",
+   "detail": "US offer to Denmark, 1946",
+   "price": 100000000.0,
+   "fact": "The US offered to pay in gold. Denmark kept the island.",
+   "source": "https://en.wikipedia.org/wiki/Proposed_United_States_acquisition_of_Greenland"
+  },
+  {
+   "id": "cession",
+   "emoji": "🏜️",
+   "title": "California and much of the Southwest",
+   "detail": "Paid by the US to Mexico, 1848",
+   "price": 15000000.0,
+   "fact": "It was part of the treaty that ended the Mexican-American War.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo"
+  },
+  {
+   "id": "guantanamo",
+   "emoji": "🏴",
+   "title": "Renting Guantanamo Bay",
+   "detail": "US rent to Cuba, per year",
+   "price": 4085.0,
+   "fact": "Cuba has cashed only one check since its revolution.",
+   "source": "https://en.wikipedia.org/wiki/Guantanamo_Bay_Naval_Base"
+  },
+  {
+   "id": "niihau",
+   "emoji": "🐚",
+   "title": "The Hawaiian island of Niihau",
+   "detail": "Bought by one family, 1864",
+   "price": 10000.0,
+   "fact": "The same family still owns it.",
+   "source": "https://en.wikipedia.org/wiki/Niihau"
+  },
+  {
+   "id": "alcatraz",
+   "emoji": "⛓️",
+   "title": "Alcatraz Island",
+   "detail": "Bought for the US, 1846",
+   "price": 5000.0,
+   "fact": "Before that, it was given away in return for building a lighthouse.",
+   "source": "https://en.wikipedia.org/wiki/Alcatraz_Island"
+  },
+  {
+   "id": "londonbridge",
+   "emoji": "🌉",
+   "title": "London Bridge",
+   "detail": "Bought and moved to Arizona, 1968",
+   "price": 2460000.0,
+   "fact": "Only the outer stones were used, to cover a new bridge.",
+   "source": "https://en.wikipedia.org/wiki/London_Bridge_(Lake_Havasu_City)"
+  },
+  {
+   "id": "monticello",
+   "emoji": "🏡",
+   "title": "Thomas Jefferson's home, Monticello",
+   "detail": "Sold to a Navy officer, 1834",
+   "price": 2500.0,
+   "fact": "The buyer, Uriah Levy, admired Jefferson and saved the house from ruin.",
+   "source": "https://en.wikipedia.org/wiki/Monticello"
+  },
+  {
+   "id": "pentagon",
+   "emoji": "⭐",
+   "title": "Building the Pentagon",
+   "detail": "Finished in 1943",
+   "price": 83000000.0,
+   "fact": "It was dedicated just 16 months after work began.",
+   "source": "https://en.wikipedia.org/wiki/The_Pentagon"
+  },
+  {
+   "id": "willis",
+   "emoji": "🏙️",
+   "title": "Building Chicago's Sears Tower",
+   "detail": "Finished in the 1970s",
+   "price": 150000000.0,
+   "fact": "It is now called the Willis Tower.",
+   "source": "https://en.wikipedia.org/wiki/Willis_Tower"
+  },
+  {
+   "id": "wtc",
+   "emoji": "🗽",
+   "title": "Building One World Trade Center",
+   "detail": "New York",
+   "price": 3900000000.0,
+   "fact": "It is 1,776 feet tall, after the year of independence.",
+   "source": "https://en.wikipedia.org/wiki/One_World_Trade_Center"
+  },
+  {
+   "id": "taipei101",
+   "emoji": "🎋",
+   "title": "Building Taipei 101",
+   "detail": "Taiwan, opened 2004",
+   "price": 1900000000.0,
+   "fact": "It was the world's tallest building until 2009.",
+   "source": "https://en.wikipedia.org/wiki/Taipei_101"
+  },
+  {
+   "id": "petronas",
+   "emoji": "🌃",
+   "title": "Building the Petronas Towers",
+   "detail": "Malaysia, 1990s",
+   "price": 1600000000.0,
+   "fact": "They are still the tallest twin skyscrapers in the world.",
+   "source": "https://en.wikipedia.org/wiki/Petronas_Towers"
+  },
+  {
+   "id": "marinabay",
+   "emoji": "🏊",
+   "title": "Building Marina Bay Sands",
+   "detail": "Singapore resort, with the land",
+   "price": 6880000000.0,
+   "fact": "It has an infinity pool on the roof.",
+   "source": "https://en.wikipedia.org/wiki/Marina_Bay_Sands"
+  },
+  {
+   "id": "clocktowers",
+   "emoji": "🕋",
+   "title": "Building Mecca's giant clock tower",
+   "detail": "Saudi Arabia",
+   "price": 15000000000.0,
+   "fact": "The tower has 120 floors and 96 elevators.",
+   "source": "https://en.wikipedia.org/wiki/The_Clock_Towers"
+  },
+  {
+   "id": "allegiant",
+   "emoji": "🏈",
+   "title": "Building the Raiders' Vegas stadium",
+   "detail": "Allegiant Stadium",
+   "price": 1900000000.0,
+   "fact": "It opened in 2020.",
+   "source": "https://en.wikipedia.org/wiki/Allegiant_Stadium"
+  },
+  {
+   "id": "astrodome",
+   "emoji": "⚾",
+   "title": "Building the Houston Astrodome",
+   "detail": "Opened in 1965",
+   "price": 35000000.0,
+   "fact": "It was nicknamed the \"Eighth Wonder of the World\".",
+   "source": "https://en.wikipedia.org/wiki/Astrodome"
+  },
+  {
+   "id": "yankeestadium",
+   "emoji": "🏟️",
+   "title": "Building the first Yankee Stadium",
+   "detail": "Opened in 1923",
+   "price": 2400000.0,
+   "fact": "Its nickname was \"The House That Ruth Built\".",
+   "source": "https://en.wikipedia.org/wiki/Yankee_Stadium_(1923)"
+  },
+  {
+   "id": "rosebowl",
+   "emoji": "🌹",
+   "title": "Building the Rose Bowl stadium",
+   "detail": "Pasadena, 1922",
+   "price": 272198.0,
+   "fact": "It is now a National Historic Landmark.",
+   "source": "https://en.wikipedia.org/wiki/Rose_Bowl_(stadium)"
+  },
+  {
+   "id": "fenway",
+   "emoji": "🧦",
+   "title": "Building Fenway Park",
+   "detail": "Boston, 1912",
+   "price": 650000.0,
+   "fact": "The Red Sox still play there.",
+   "source": "https://en.wikipedia.org/wiki/Fenway_Park"
+  },
+  {
+   "id": "sphere",
+   "emoji": "🟠",
+   "title": "Building the Las Vegas Sphere",
+   "detail": "Opened in 2023",
+   "price": 2300000000.0,
+   "fact": "The band U2 played the first show.",
+   "source": "https://en.wikipedia.org/wiki/Sphere_(venue)"
+  },
+  {
+   "id": "bellagio",
+   "emoji": "⛲",
+   "title": "Building the Bellagio hotel",
+   "detail": "Las Vegas, 1998",
+   "price": 1600000000.0,
+   "fact": "It is famous for its dancing fountains.",
+   "source": "https://en.wikipedia.org/wiki/Bellagio_(resort)"
+  },
+  {
+   "id": "luxor",
+   "emoji": "🔺",
+   "title": "Building the Luxor pyramid hotel",
+   "detail": "Las Vegas, 1993",
+   "price": 375000000.0,
+   "fact": "A beam of light shines from the tip into the sky.",
+   "source": "https://en.wikipedia.org/wiki/Luxor_Las_Vegas"
+  },
+  {
+   "id": "flamingo",
+   "emoji": "🦩",
+   "title": "Building the Flamingo casino",
+   "detail": "Las Vegas, 1946",
+   "price": 6000000.0,
+   "fact": "It's said that Bugsy Siegel named it after his girlfriend, for her long legs.",
+   "source": "https://en.wikipedia.org/wiki/Flamingo_Las_Vegas"
+  },
+  {
+   "id": "erie",
+   "emoji": "🛶",
+   "title": "Digging the Erie Canal",
+   "detail": "Finished in 1825",
+   "price": 7143000.0,
+   "fact": "It linked the Atlantic Ocean with the Great Lakes.",
+   "source": "https://en.wikipedia.org/wiki/Erie_Canal"
+  },
+  {
+   "id": "bigdig",
+   "emoji": "🚧",
+   "title": "Boston's Big Dig tunnels",
+   "detail": "Final cost, 2007",
+   "price": 14600000000.0,
+   "fact": "The first estimate was $2.8 billion.",
+   "source": "https://en.wikipedia.org/wiki/Big_Dig"
+  },
+  {
+   "id": "interstate",
+   "emoji": "🛣️",
+   "title": "America's Interstate highways",
+   "detail": "Total cost over 35 years",
+   "price": 114000000000.0,
+   "fact": "The plan was to spend $25 billion over 12 years.",
+   "source": "https://en.wikipedia.org/wiki/Interstate_Highway_System"
+  },
+  {
+   "id": "washmonument",
+   "emoji": "🏛️",
+   "title": "Building the Washington Monument",
+   "detail": "Finished in the 1880s",
+   "price": 1187710.0,
+   "fact": "It was the tallest structure in the world until the Eiffel Tower.",
+   "source": "https://en.wikipedia.org/wiki/Washington_Monument"
+  },
+  {
+   "id": "jefferson",
+   "emoji": "🌸",
+   "title": "Building the Jefferson Memorial",
+   "detail": "Washington, D.C., 1943",
+   "price": 3000000.0,
+   "fact": "More than two million people visit each year.",
+   "source": "https://en.wikipedia.org/wiki/Jefferson_Memorial"
+  },
+  {
+   "id": "fallingwater",
+   "emoji": "💧",
+   "title": "Building the house Fallingwater",
+   "detail": "By Frank Lloyd Wright, 1930s",
+   "price": 155000.0,
+   "fact": "The owner had planned to spend $20,000 to $30,000.",
+   "source": "https://en.wikipedia.org/wiki/Fallingwater"
+  },
+  {
+   "id": "playboy",
+   "emoji": "🐰",
+   "title": "The Playboy Mansion",
+   "detail": "Bought in 1971",
+   "price": 1050000.0,
+   "fact": "In 2016, it sold for $100 million.",
+   "source": "https://en.wikipedia.org/wiki/Playboy_Mansion"
+  },
+  {
+   "id": "biosphere",
+   "emoji": "🌍",
+   "title": "Building Biosphere 2",
+   "detail": "A sealed world in Arizona, 1991",
+   "price": 150000000.0,
+   "fact": "It was a test of living in a closed system, like a space colony.",
+   "source": "https://en.wikipedia.org/wiki/Biosphere_2"
+  },
+  {
+   "id": "magickingdom",
+   "emoji": "🎢",
+   "title": "A ticket to Walt Disney World",
+   "detail": "Adult entry, 1971",
+   "price": 3.5,
+   "fact": "It opened on October 1, 1971.",
+   "source": "https://en.wikipedia.org/wiki/Magic_Kingdom"
+  },
+  {
+   "id": "nowhere",
+   "emoji": "🏞️",
+   "title": "Alaska's \"Bridge to Nowhere\"",
+   "detail": "Planned cost",
+   "price": 398000000.0,
+   "fact": "It was never built.",
+   "source": "https://en.wikipedia.org/wiki/Gravina_Island_Bridge"
+  },
+  {
+   "id": "cloudgate",
+   "emoji": "🫘",
+   "title": "Chicago's shiny Bean sculpture",
+   "detail": "Cloud Gate, final cost",
+   "price": 23000000.0,
+   "fact": "The first estimate was $6 million.",
+   "source": "https://en.wikipedia.org/wiki/Cloud_Gate"
+  },
+  {
+   "id": "redeemer",
+   "emoji": "⛪",
+   "title": "Building Christ the Redeemer",
+   "detail": "Rio de Janeiro, 1931",
+   "price": 250000.0,
+   "fact": "It took nine years to build.",
+   "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)"
+  },
+  {
+   "id": "akashi",
+   "emoji": "🌁",
+   "title": "Japan's longest suspension bridge",
+   "detail": "Akashi Kaikyo Bridge, 1998",
+   "price": 3600000000.0,
+   "fact": "When it opened, it had the longest span in the world.",
+   "source": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+  },
+  {
+   "id": "fortknox",
+   "emoji": "🪙",
+   "title": "Building the Fort Knox gold vault",
+   "detail": "Kentucky, 1936",
+   "price": 560000.0,
+   "fact": "It holds a little over half of the US government's gold.",
+   "source": "https://en.wikipedia.org/wiki/United_States_Bullion_Depository"
+  },
+  {
+   "id": "antilia",
+   "emoji": "🚁",
+   "title": "The Ambani family's skyscraper home",
+   "detail": "Antilia, Mumbai, cost to build",
+   "price": 2000000000.0,
+   "fact": "It has room for 168 cars and nine high-speed elevators.",
+   "source": "https://en.wikipedia.org/wiki/Antilia_(building)"
+  },
+  {
+   "id": "penthouse",
+   "emoji": "🌆",
+   "title": "A New York penthouse",
+   "detail": "220 Central Park South, 2019",
+   "price": 238000000.0,
+   "fact": "It was the most expensive home ever sold in the US.",
+   "source": "https://en.wikipedia.org/wiki/220_Central_Park_South"
+  },
+  {
+   "id": "levittown",
+   "emoji": "🏘️",
+   "title": "A new house in Levittown, New York",
+   "detail": "Late 1940s",
+   "price": 8000.0,
+   "fact": "The kitchen appliances and a television were included.",
+   "source": "https://en.wikipedia.org/wiki/Levittown,_New_York"
+  },
+  {
+   "id": "bilbao",
+   "emoji": "🐟",
+   "title": "Building the Guggenheim in Bilbao",
+   "detail": "Spain, 1997",
+   "price": 100000000.0,
+   "fact": "The architect was Frank Gehry.",
+   "source": "https://en.wikipedia.org/wiki/Guggenheim_Museum_Bilbao"
+  },
+  {
+   "id": "ferris",
+   "emoji": "🎡",
+   "title": "Building the first Ferris wheel",
+   "detail": "Chicago World's Fair, 1893",
+   "price": 385000.0,
+   "fact": "It was 264 feet tall.",
+   "source": "https://en.wikipedia.org/wiki/Ferris_Wheel_(1893)"
+  },
+  {
+   "id": "biltmore",
+   "emoji": "🏰",
+   "title": "Building America's largest private house",
+   "detail": "Biltmore Estate, 1895",
+   "price": 5000000.0,
+   "fact": "George Vanderbilt bought 125,000 acres of land around it.",
+   "source": "https://en.wikipedia.org/wiki/Biltmore_Estate"
+  },
+  {
+   "id": "mallofamerica",
+   "emoji": "🛍️",
+   "title": "Building the Mall of America",
+   "detail": "Minnesota, 1992",
+   "price": 650000000.0,
+   "fact": "It has its own theme park inside.",
+   "source": "https://en.wikipedia.org/wiki/Mall_of_America"
+  },
+  {
+   "id": "kingdaka",
+   "emoji": "😱",
+   "title": "Building the tallest roller coaster",
+   "detail": "Kingda Ka, New Jersey, 2005",
+   "price": 25000000.0,
+   "fact": "It was 456 feet tall and went 128 miles an hour.",
+   "source": "https://en.wikipedia.org/wiki/Kingda_Ka"
+  },
+  {
+   "id": "railroad",
+   "emoji": "🚂",
+   "title": "Laying one mile of railroad",
+   "detail": "US payment for flat land, 1860s",
+   "price": 16000.0,
+   "fact": "For a mile in the mountains, the government paid $48,000.",
+   "source": "https://en.wikipedia.org/wiki/First_transcontinental_railroad"
+  },
+  {
+   "id": "searshouse",
+   "emoji": "📦",
+   "title": "A mail-order house from Sears",
+   "detail": "Cheapest in the first catalog, 1908",
+   "price": 360.0,
+   "fact": "Sears sold more than 70,000 of them.",
+   "source": "https://en.wikipedia.org/wiki/Sears_Modern_Homes"
+  },
+  {
+   "id": "instagram",
+   "emoji": "📸",
+   "title": "Instagram",
+   "detail": "Bought by Facebook, 2012",
+   "price": 1000000000.0,
+   "fact": "The app was less than two years old.",
+   "source": "https://en.wikipedia.org/wiki/Instagram"
+  },
+  {
+   "id": "youtube",
+   "emoji": "▶️",
+   "title": "YouTube",
+   "detail": "Bought by Google, 2006",
+   "price": 1650000000.0,
+   "fact": "Its first video, \"Me at the zoo\", had gone up the year before.",
+   "source": "https://en.wikipedia.org/wiki/YouTube"
+  },
+  {
+   "id": "android",
+   "emoji": "🤖",
+   "title": "Android, the company",
+   "detail": "Bought by Google, 2005",
+   "price": 50000000.0,
+   "fact": "A Google executive called it the company's \"best deal ever\".",
+   "source": "https://en.wikipedia.org/wiki/Android_(operating_system)"
+  },
+  {
+   "id": "mojang",
+   "emoji": "⛏️",
+   "title": "The company behind Minecraft",
+   "detail": "Bought by Microsoft, 2014",
+   "price": 2500000000.0,
+   "fact": "Minecraft is the best-selling video game of all time.",
+   "source": "https://en.wikipedia.org/wiki/Mojang_Studios"
+  },
+  {
+   "id": "twitch",
+   "emoji": "🟣",
+   "title": "Twitch, the streaming site",
+   "detail": "Bought by Amazon, 2014",
+   "price": 970000000.0,
+   "fact": "It began as a spin-off from a site called Justin.tv.",
+   "source": "https://en.wikipedia.org/wiki/Twitch_(service)"
+  },
+  {
+   "id": "tumblr",
+   "emoji": "📒",
+   "title": "Tumblr",
+   "detail": "Bought by Yahoo, 2013",
+   "price": 1100000000.0,
+   "fact": "Six years later, it was reportedly sold for less than $3 million.",
+   "source": "https://en.wikipedia.org/wiki/Tumblr"
+  },
+  {
+   "id": "marvel",
+   "emoji": "🦸",
+   "title": "Marvel, with all its superheroes",
+   "detail": "Bought by Disney, 2009",
+   "price": 4000000000.0,
+   "fact": "Marvel shareholders were paid in both cash and Disney stock.",
+   "source": "https://en.wikipedia.org/wiki/Marvel_Entertainment"
+  },
+  {
+   "id": "lucasfilm",
+   "emoji": "⚔️",
+   "title": "Lucasfilm, the home of Star Wars",
+   "detail": "Bought by Disney, 2012",
+   "price": 4050000000.0,
+   "fact": "About half of it was paid in Disney stock.",
+   "source": "https://en.wikipedia.org/wiki/Lucasfilm"
+  },
+  {
+   "id": "pixarjobs",
+   "emoji": "💡",
+   "title": "The technology behind Pixar",
+   "detail": "Paid to George Lucas by Steve Jobs, 1986",
+   "price": 5000000.0,
+   "fact": "Jobs also put another $5 million into the new company.",
+   "source": "https://en.wikipedia.org/wiki/Pixar"
+  },
+  {
+   "id": "pixardisney",
+   "emoji": "🏮",
+   "title": "Pixar",
+   "detail": "Bought by Disney, 2006",
+   "price": 7400000000.0,
+   "fact": "It was paid for entirely in Disney stock.",
+   "source": "https://en.wikipedia.org/wiki/Pixar"
+  },
+  {
+   "id": "skype",
+   "emoji": "☎️",
+   "title": "Skype",
+   "detail": "Bought by Microsoft, 2011",
+   "price": 8500000000.0,
+   "fact": "Microsoft shut Skype down in 2025.",
+   "source": "https://en.wikipedia.org/wiki/Skype"
+  },
+  {
+   "id": "beats",
+   "emoji": "🎧",
+   "title": "Beats by Dre",
+   "detail": "Bought by Apple, 2014",
+   "price": 3000000000.0,
+   "fact": "It was the largest purchase in Apple's history.",
+   "source": "https://en.wikipedia.org/wiki/Beats_Electronics"
+  },
+  {
+   "id": "slack",
+   "emoji": "💬",
+   "title": "Slack, the office chat app",
+   "detail": "Bought by Salesforce, 2021",
+   "price": 27700000000.0,
+   "fact": "Slack began as a tool made by a video game company.",
+   "source": "https://en.wikipedia.org/wiki/Slack_(software)"
+  },
+  {
+   "id": "myspace",
+   "emoji": "👥",
+   "title": "Myspace, at its peak",
+   "detail": "Bought by News Corp, 2005",
+   "price": 580000000.0,
+   "fact": "The next year, it passed Google as the most visited US website.",
+   "source": "https://en.wikipedia.org/wiki/Myspace"
+  },
+  {
+   "id": "myspace2",
+   "emoji": "📉",
+   "title": "Myspace, after Facebook won",
+   "detail": "Bought by Justin Timberlake and others",
+   "price": 35000000.0,
+   "fact": "Six years earlier, it had sold for $580 million.",
+   "source": "https://en.wikipedia.org/wiki/Myspace"
+  },
+  {
+   "id": "wholefoods",
+   "emoji": "🥑",
+   "title": "Whole Foods Market",
+   "detail": "Bought by Amazon, 2017",
+   "price": 13700000000.0,
+   "fact": "Its main office is in Austin, Texas.",
+   "source": "https://en.wikipedia.org/wiki/Whole_Foods_Market"
+  },
+  {
+   "id": "zappos",
+   "emoji": "👠",
+   "title": "Zappos, the online shoe store",
+   "detail": "Bought by Amazon, 2009",
+   "price": 1200000000.0,
+   "fact": "It first launched as Shoesite.com.",
+   "source": "https://en.wikipedia.org/wiki/Zappos"
+  },
+  {
+   "id": "geocities",
+   "emoji": "🚧",
+   "title": "GeoCities, home of early web pages",
+   "detail": "Bought by Yahoo, 1999",
+   "price": 3570000000.0,
+   "fact": "Yahoo closed it ten years later.",
+   "source": "https://en.wikipedia.org/wiki/GeoCities"
+  },
+  {
+   "id": "washpost",
+   "emoji": "🗞️",
+   "title": "The Washington Post newspaper",
+   "detail": "Bought by Jeff Bezos, 2013",
+   "price": 250000000.0,
+   "fact": "One family had owned it for about 80 years.",
+   "source": "https://en.wikipedia.org/wiki/The_Washington_Post"
+  },
+  {
+   "id": "commanders",
+   "emoji": "🏈",
+   "title": "The Washington Commanders",
+   "detail": "NFL team, sold in 2023",
+   "price": 6050000000.0,
+   "fact": "Dan Snyder had owned the team since 1999.",
+   "source": "https://en.wikipedia.org/wiki/Washington_Commanders"
+  },
+  {
+   "id": "supreme",
+   "emoji": "🛹",
+   "title": "Supreme, the streetwear brand",
+   "detail": "Bought by VF, 2020",
+   "price": 2100000000.0,
+   "fact": "It started as one New York shop in 1994.",
+   "source": "https://en.wikipedia.org/wiki/Supreme_(brand)"
+  },
+  {
+   "id": "victoria",
+   "emoji": "🎀",
+   "title": "Victoria's Secret, the whole company",
+   "detail": "Sold in 1982",
+   "price": 1000000.0,
+   "fact": "It had been going for about five years.",
+   "source": "https://en.wikipedia.org/wiki/Victoria's_Secret"
+  },
+  {
+   "id": "mcdonalds",
+   "emoji": "🍔",
+   "title": "McDonald's, the whole company",
+   "detail": "Paid by Ray Kroc to the brothers, 1961",
+   "price": 2700000.0,
+   "fact": "Kroc had joined as a franchise agent in 1955.",
+   "source": "https://en.wikipedia.org/wiki/McDonald's"
+  },
+  {
+   "id": "kfc",
+   "emoji": "🍗",
+   "title": "Kentucky Fried Chicken",
+   "detail": "Sold by Colonel Sanders, 1964",
+   "price": 2000000.0,
+   "fact": "The deal also gave him a salary for life.",
+   "source": "https://en.wikipedia.org/wiki/KFC"
+  },
+  {
+   "id": "blockbuster",
+   "emoji": "📼",
+   "title": "Netflix, when Blockbuster said no",
+   "detail": "Offered to Blockbuster, 2000",
+   "price": 50000000.0,
+   "fact": "Blockbuster went bankrupt ten years later.",
+   "source": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)"
+  },
+  {
+   "id": "coke",
+   "emoji": "🥤",
+   "title": "The Coca-Cola recipe and name",
+   "detail": "Bought by Asa Candler, 1889",
+   "price": 2300.0,
+   "fact": "He went on to found The Coca-Cola Company.",
+   "source": "https://en.wikipedia.org/wiki/The_Coca-Cola_Company"
+  },
+  {
+   "id": "aicom",
+   "emoji": "🌐",
+   "title": "The web address ai.com",
+   "detail": "Sold in 2025",
+   "price": 70000000.0,
+   "fact": "In 2026, shop.com sold for even more.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_domain_names"
+  },
+  {
+   "id": "voicecom",
+   "emoji": "🗣️",
+   "title": "The web address voice.com",
+   "detail": "Sold in 2019",
+   "price": 30000000.0,
+   "fact": "The seller was the software company MicroStrategy.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_domain_names"
+  },
+  {
+   "id": "teslacom",
+   "emoji": "⚡",
+   "title": "The web address tesla.com",
+   "detail": "Bought by Tesla, 2014",
+   "price": 11000000.0,
+   "fact": "Elon Musk later gave away the price in a tweet.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_domain_names"
+  },
+  {
+   "id": "shopcom",
+   "emoji": "🛒",
+   "title": "The web address shop.com",
+   "detail": "Sold in September 2026",
+   "price": 99000000.0,
+   "fact": "The buyer was the online store company Shopify.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_domain_names"
+  },
+  {
+   "id": "dippindots",
+   "emoji": "🍨",
+   "title": "Dippin' Dots, the ice cream company",
+   "detail": "Sold in 2022",
+   "price": 222000000.0,
+   "fact": "The ice cream dots are frozen with liquid nitrogen.",
+   "source": "https://en.wikipedia.org/wiki/Dippin'_Dots"
+  },
+  {
+   "id": "clerks",
+   "emoji": "🏪",
+   "title": "Making the movie Clerks",
+   "detail": "Budget, 1994",
+   "price": 27575.0,
+   "fact": "It was shot in the store where the director worked.",
+   "source": "https://en.wikipedia.org/wiki/Clerks_(film)"
+  },
+  {
+   "id": "snowwhite",
+   "emoji": "🍎",
+   "title": "Making Snow White",
+   "detail": "Disney's first full cartoon, 1937",
+   "price": 1500000.0,
+   "fact": "Walt Disney mortgaged his house to help pay for it.",
+   "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)"
+  },
+  {
+   "id": "toystory",
+   "emoji": "🤠",
+   "title": "Making the first Toy Story",
+   "detail": "Budget, 1995",
+   "price": 30000000.0,
+   "fact": "It was the first full-length movie made entirely by computer.",
+   "source": "https://en.wikipedia.org/wiki/Toy_Story"
+  },
+  {
+   "id": "avatar",
+   "emoji": "💙",
+   "title": "Making the first Avatar movie",
+   "detail": "Official budget, 2009",
+   "price": 237000000.0,
+   "fact": "For years, it was the highest-grossing movie of all time.",
+   "source": "https://en.wikipedia.org/wiki/Avatar_(2009_film)"
+  },
+  {
+   "id": "gonewind",
+   "emoji": "🌬️",
+   "title": "Making Gone with the Wind",
+   "detail": "Budget, 1939",
+   "price": 3850000.0,
+   "fact": "1,400 unknown women were interviewed to play Scarlett.",
+   "source": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)"
+  },
+  {
+   "id": "oz",
+   "emoji": "🌪️",
+   "title": "Making The Wizard of Oz",
+   "detail": "Budget, 1939",
+   "price": 2770000.0,
+   "fact": "It was the studio's most expensive movie at the time.",
+   "source": "https://en.wikipedia.org/wiki/The_Wizard_of_Oz"
+  },
+  {
+   "id": "kingkong",
+   "emoji": "🦍",
+   "title": "Making the first King Kong",
+   "detail": "Budget, 1933",
+   "price": 672254.75,
+   "fact": "The movie made about $10 million.",
+   "source": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)"
+  },
+  {
+   "id": "psycho",
+   "emoji": "🚿",
+   "title": "Making the movie Psycho",
+   "detail": "Budget, 1960",
+   "price": 806947.0,
+   "fact": "It earned $50 million.",
+   "source": "https://en.wikipedia.org/wiki/Psycho_(1960_film)"
+  },
+  {
+   "id": "et",
+   "emoji": "👽",
+   "title": "Making the movie E.T.",
+   "detail": "Budget, 1982",
+   "price": 10500000.0,
+   "fact": "M&M's said no to being in it, so E.T. eats Reese's Pieces.",
+   "source": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial"
+  },
+  {
+   "id": "evildead",
+   "emoji": "🪚",
+   "title": "Making The Evil Dead",
+   "detail": "Budget, 1981",
+   "price": 375000.0,
+   "fact": "It was filmed in a remote cabin in Tennessee.",
+   "source": "https://en.wikipedia.org/wiki/The_Evil_Dead"
+  },
+  {
+   "id": "getout",
+   "emoji": "☕",
+   "title": "Making the movie Get Out",
+   "detail": "Budget, 2017",
+   "price": 4500000.0,
+   "fact": "It won the Oscar for Best Original Screenplay.",
+   "source": "https://en.wikipedia.org/wiki/Get_Out"
+  },
+  {
+   "id": "primer",
+   "emoji": "📦",
+   "title": "Making the time-travel movie Primer",
+   "detail": "Budget, 2004",
+   "price": 7000.0,
+   "fact": "The director used to be an engineer.",
+   "source": "https://en.wikipedia.org/wiki/Primer_(film)"
+  },
+  {
+   "id": "willie",
+   "emoji": "🐭",
+   "title": "Making Steamboat Willie",
+   "detail": "Mickey Mouse cartoon, 1928",
+   "price": 4986.69,
+   "fact": "That included the copies sent to movie theaters.",
+   "source": "https://en.wikipedia.org/wiki/Steamboat_Willie"
+  },
+  {
+   "id": "cleopatra",
+   "emoji": "🐍",
+   "title": "Making the movie Cleopatra",
+   "detail": "Budget, 1963",
+   "price": 31100000.0,
+   "fact": "It was the most expensive movie yet, and nearly bankrupted the studio.",
+   "source": "https://en.wikipedia.org/wiki/Cleopatra_(1963_film)"
+  },
+  {
+   "id": "bttf",
+   "emoji": "⏰",
+   "title": "Making Back to the Future",
+   "detail": "Budget, 1985",
+   "price": 19000000.0,
+   "fact": "Swapping the lead actor for Michael J. Fox added $4 million.",
+   "source": "https://en.wikipedia.org/wiki/Back_to_the_Future"
+  },
+  {
+   "id": "theroom",
+   "emoji": "🥄",
+   "title": "Making the famously bad movie The Room",
+   "detail": "Budget, 2003",
+   "price": 6000000.0,
+   "fact": "Its one billboard in Hollywood stayed up for over five years.",
+   "source": "https://en.wikipedia.org/wiki/The_Room"
+  },
+  {
+   "id": "parasite",
+   "emoji": "🍑",
+   "title": "Making the movie Parasite",
+   "detail": "Budget, 2019",
+   "price": 11400000.0,
+   "fact": "It was the first movie not in English to win Best Picture.",
+   "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
+  },
+  {
+   "id": "homealone",
+   "emoji": "🏠",
+   "title": "Making the movie Home Alone",
+   "detail": "Budget, 1990",
+   "price": 18000000.0,
+   "fact": "John Hughes wrote and produced it.",
+   "source": "https://en.wikipedia.org/wiki/Home_Alone"
+  },
+  {
+   "id": "shrek",
+   "emoji": "🧅",
+   "title": "Making the first Shrek",
+   "detail": "Budget, 2001",
+   "price": 60000000.0,
+   "fact": "Chris Farley had recorded most of Shrek's lines before he died.",
+   "source": "https://en.wikipedia.org/wiki/Shrek"
+  },
+  {
+   "id": "lionking",
+   "emoji": "🦁",
+   "title": "Making the first Lion King",
+   "detail": "Budget, 1994",
+   "price": 45000000.0,
+   "fact": "It came out in June 1994.",
+   "source": "https://en.wikipedia.org/wiki/The_Lion_King"
+  },
+  {
+   "id": "frozen",
+   "emoji": "⛄",
+   "title": "Making the movie Frozen",
+   "detail": "Budget, 2013",
+   "price": 150000000.0,
+   "fact": "It made $1.28 billion.",
+   "source": "https://en.wikipedia.org/wiki/Frozen_(2013_film)"
+  },
+  {
+   "id": "matrix",
+   "emoji": "💊",
+   "title": "Making The Matrix",
+   "detail": "Budget, 1999",
+   "price": 63000000.0,
+   "fact": "Will Smith turned down the role of Neo.",
+   "source": "https://en.wikipedia.org/wiki/The_Matrix"
+  },
+  {
+   "id": "sharknado",
+   "emoji": "🦈",
+   "title": "Making the TV movie Sharknado",
+   "detail": "Budget, 2013",
+   "price": 2000000.0,
+   "fact": "It became a hit on Twitter, so the channel showed it again a week later.",
+   "source": "https://en.wikipedia.org/wiki/Sharknado"
+  },
+  {
+   "id": "plan9",
+   "emoji": "🛸",
+   "title": "Making Plan 9 from Outer Space",
+   "detail": "Budget, 1950s",
+   "price": 60000.0,
+   "fact": "Its star, Bela Lugosi, died before most of it was made.",
+   "source": "https://en.wikipedia.org/wiki/Plan_9_from_Outer_Space"
+  },
+  {
+   "id": "odyssey2001",
+   "emoji": "🌌",
+   "title": "Making 2001: A Space Odyssey",
+   "detail": "Budget, 1968",
+   "price": 10500000.0,
+   "fact": "The crew built a giant spinning wheel as a film set.",
+   "source": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"
+  },
+  {
+   "id": "dirtydancing",
+   "emoji": "💃",
+   "title": "Making the movie Dirty Dancing",
+   "detail": "Budget, 1987",
+   "price": 4500000.0,
+   "fact": "It made over $214 million.",
+   "source": "https://en.wikipedia.org/wiki/Dirty_Dancing"
+  },
+  {
+   "id": "greekwedding",
+   "emoji": "👰",
+   "title": "Making My Big Fat Greek Wedding",
+   "detail": "Budget, 2002",
+   "price": 5000000.0,
+   "fact": "It was a huge hit without ever being number one.",
+   "source": "https://en.wikipedia.org/wiki/My_Big_Fat_Greek_Wedding"
+  },
+  {
+   "id": "kane",
+   "emoji": "🛷",
+   "title": "Making the movie Citizen Kane",
+   "detail": "Budget, 1941",
+   "price": 839727.0,
+   "fact": "Orson Welles directed it and played the lead.",
+   "source": "https://en.wikipedia.org/wiki/Citizen_Kane"
+  },
+  {
+   "id": "superman78",
+   "emoji": "🦸‍♂️",
+   "title": "Making the first big Superman movie",
+   "detail": "Budget, 1978",
+   "price": 55000000.0,
+   "fact": "It was the most expensive movie ever made at that point.",
+   "source": "https://en.wikipedia.org/wiki/Superman_(1978_film)"
+  },
+  {
+   "id": "castaway",
+   "emoji": "🏐",
+   "title": "Making the movie Cast Away",
+   "detail": "Budget, 2000",
+   "price": 90000000.0,
+   "fact": "Tom Hanks talks to a volleyball named Wilson.",
+   "source": "https://en.wikipedia.org/wiki/Cast_Away"
+  },
+  {
+   "id": "bullitt",
+   "emoji": "🚓",
+   "title": "Making the movie Bullitt",
+   "detail": "Budget, 1968",
+   "price": 4000000.0,
+   "fact": "It is famous for its car chase through San Francisco.",
+   "source": "https://en.wikipedia.org/wiki/Bullitt"
+  },
+  {
+   "id": "casablanca",
+   "emoji": "🎹",
+   "title": "The story rights for Casablanca",
+   "detail": "An unproduced play, 1942",
+   "price": 20000.0,
+   "fact": "No one in Hollywood had ever paid that much for an unproduced play.",
+   "source": "https://en.wikipedia.org/wiki/Casablanca_(film)"
+  },
+  {
+   "id": "hepburn",
+   "emoji": "👗",
+   "title": "Audrey Hepburn's little black dress",
+   "detail": "From Breakfast at Tiffany's, auction",
+   "price": 923187.0,
+   "fact": "It was designed by Hubert de Givenchy.",
+   "source": "https://en.wikipedia.org/wiki/Black_Givenchy_dress_of_Audrey_Hepburn"
+  },
+  {
+   "id": "travolta",
+   "emoji": "🕺",
+   "title": "Princess Diana's Travolta dress",
+   "detail": "Auction, 2013",
+   "price": 362424.0,
+   "fact": "She wore it to dance with John Travolta at the White House.",
+   "source": "https://en.wikipedia.org/wiki/Travolta_dress"
+  },
+  {
+   "id": "leia",
+   "emoji": "👙",
+   "title": "Princess Leia's gold bikini",
+   "detail": "Star Wars costume, auction, 2024",
+   "price": 175000.0,
+   "fact": "Carrie Fisher wore it in Return of the Jedi.",
+   "source": "https://en.wikipedia.org/wiki/Princess_Leia's_bikini"
+  },
+  {
+   "id": "lion",
+   "emoji": "🦁",
+   "title": "The Cowardly Lion's costume",
+   "detail": "From The Wizard of Oz, sold in 2006",
+   "price": 826000.0,
+   "fact": "It had been sold for $2,400 in 1970.",
+   "source": "https://en.wikipedia.org/wiki/Cowardly_Lion"
+  },
+  {
+   "id": "toast",
+   "emoji": "🥪",
+   "title": "A grilled cheese with a holy face",
+   "detail": "Said to show the Virgin Mary, 2004",
+   "price": 28000.0,
+   "fact": "An online casino bought it on eBay.",
+   "source": "https://en.wikipedia.org/wiki/GoldenPalace.com"
+  },
+  {
+   "id": "frenchfry",
+   "emoji": "🍟",
+   "title": "A fake French fry",
+   "detail": "Plastic, from a McDonald's TV ad",
+   "price": 75100.0,
+   "fact": "The buyer was an online casino known for buying odd things.",
+   "source": "https://en.wikipedia.org/wiki/GoldenPalace.com"
+  },
+  {
+   "id": "hartley",
+   "emoji": "🎻",
+   "title": "The violin played on the Titanic",
+   "detail": "Wallace Hartley's, auction, 2013",
+   "price": 1700000.0,
+   "fact": "He and his band kept playing as the ship sank.",
+   "source": "https://en.wikipedia.org/wiki/Wallace_Hartley"
+  },
+  {
+   "id": "ruthsalary",
+   "emoji": "⚾",
+   "title": "One year of Babe Ruth's pay",
+   "detail": "New York Yankees, 1930",
+   "price": 80000.0,
+   "fact": "That was more than twice what the next best-paid player made.",
+   "source": "https://en.wikipedia.org/wiki/Babe_Ruth"
+  },
+  {
+   "id": "ruthjersey",
+   "emoji": "👕",
+   "title": "Babe Ruth's \"called shot\" jersey",
+   "detail": "World Series 1932, auction, 2024",
+   "price": 24000000.0,
+   "fact": "He wore it in Game 3, when he may have pointed to where he'd hit the ball.",
+   "source": "https://en.wikipedia.org/wiki/Babe_Ruth"
+  },
+  {
+   "id": "handofgod",
+   "emoji": "🤾",
+   "title": "The \"Hand of God\" soccer ball",
+   "detail": "World Cup 1986, auction, 2026",
+   "price": 3300000.0,
+   "fact": "It once belonged to the match's referee.",
+   "source": "https://en.wikipedia.org/wiki/The_hand_of_God"
+  },
+  {
+   "id": "alifrazier",
+   "emoji": "🥊",
+   "title": "Fighting in the Fight of the Century",
+   "detail": "Pay for each boxer, 1971",
+   "price": 2500000.0,
+   "fact": "Joe Frazier and Muhammad Ali had both never lost before.",
+   "source": "https://en.wikipedia.org/wiki/Fight_of_the_Century"
+  },
+  {
+   "id": "rumble",
+   "emoji": "🥊",
+   "title": "Fighting in the Rumble in the Jungle",
+   "detail": "Pay for each boxer, 1974",
+   "price": 5000000.0,
+   "fact": "Muhammad Ali beat George Foreman in Zaire.",
+   "source": "https://en.wikipedia.org/wiki/The_Rumble_in_the_Jungle"
+  },
+  {
+   "id": "basketrules",
+   "emoji": "🏀",
+   "title": "The original rules of basketball",
+   "detail": "Auction, 2010",
+   "price": 4338500.0,
+   "fact": "James Naismith put the 13 rules up on a gym notice board.",
+   "source": "https://en.wikipedia.org/wiki/James_Naismith"
+  },
+  {
+   "id": "wagner1933",
+   "emoji": "🃏",
+   "title": "A Honus Wagner card, long ago",
+   "detail": "Catalog price, 1933",
+   "price": 50.0,
+   "fact": "Even then, that made it the most expensive baseball card.",
+   "source": "https://en.wikipedia.org/wiki/T206_Honus_Wagner"
+  },
+  {
+   "id": "wagner",
+   "emoji": "🃏",
+   "title": "A Honus Wagner baseball card",
+   "detail": "Sold in 2022",
+   "price": 7250000.0,
+   "fact": "Wagner stopped the card being made. He may have disliked its link to tobacco.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sports_cards"
+  },
+  {
+   "id": "curry",
+   "emoji": "🏀",
+   "title": "A signed Stephen Curry rookie card",
+   "detail": "Sold in 2021",
+   "price": 5900000.0,
+   "fact": "It is from 2009, his first year in the NBA.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sports_cards"
+  },
+  {
+   "id": "heisman",
+   "emoji": "🏆",
+   "title": "A Heisman Trophy",
+   "detail": "Larry Kelley's from 1936, auction, 1999",
+   "price": 328110.0,
+   "fact": "He was only the second player to win it.",
+   "source": "https://en.wikipedia.org/wiki/Heisman_Trophy"
+  },
+  {
+   "id": "sbring",
+   "emoji": "💍",
+   "title": "One Super Bowl ring",
+   "detail": "New England Patriots, Super Bowl XLIX",
+   "price": 36500.0,
+   "fact": "It was reported to be the most expensive one yet.",
+   "source": "https://en.wikipedia.org/wiki/Super_Bowl_ring"
+  },
+  {
+   "id": "sbshare",
+   "emoji": "🏈",
+   "title": "Winning the first Super Bowl",
+   "detail": "Pay for each winning player, 1967",
+   "price": 15000.0,
+   "fact": "Both TV networks wiped their tapes of the game.",
+   "source": "https://en.wikipedia.org/wiki/Super_Bowl_I"
+  },
+  {
+   "id": "stanley",
+   "emoji": "🏒",
+   "title": "The Stanley Cup",
+   "detail": "What Lord Stanley paid, 1892",
+   "price": 48.67,
+   "fact": "He bought it from a silversmith in London for ten guineas.",
+   "source": "https://en.wikipedia.org/wiki/Stanley_Cup"
+  },
+  {
+   "id": "masters",
+   "emoji": "⛳",
+   "title": "Winning the first Masters",
+   "detail": "Golf, 1934",
+   "price": 1500.0,
+   "fact": "The club couldn't afford the prizes, so its members paid for them.",
+   "source": "https://en.wikipedia.org/wiki/Masters_Tournament"
+  },
+  {
+   "id": "stengel",
+   "emoji": "💍",
+   "title": "Casey Stengel's World Series ring",
+   "detail": "From 1951, sold in 2007",
+   "price": 180000.0,
+   "fact": "He was the manager of the Yankees.",
+   "source": "https://en.wikipedia.org/wiki/World_Series_ring"
+  },
+  {
+   "id": "yeezy",
+   "emoji": "👟",
+   "title": "The first Nike Air Yeezy sneakers",
+   "detail": "Store price, 2009",
+   "price": 215.0,
+   "fact": "They sold out almost immediately.",
+   "source": "https://en.wikipedia.org/wiki/Nike_Air_Yeezy"
+  },
+  {
+   "id": "jordandeal",
+   "emoji": "🐐",
+   "title": "Signing Michael Jordan",
+   "detail": "Nike's first deal, six years, 1984",
+   "price": 2500000.0,
+   "fact": "It was three times bigger than any other shoe deal at the time.",
+   "source": "https://en.wikipedia.org/wiki/Air_Jordan_1"
+  },
+  {
+   "id": "walkoffame",
+   "emoji": "⭐",
+   "title": "A star on the Hollywood Walk of Fame",
+   "detail": "Fee, 2026",
+   "price": 85000.0,
+   "fact": "The star's sponsor pays it. It used to be $2,500, in 1980.",
+   "source": "https://en.wikipedia.org/wiki/Hollywood_Walk_of_Fame"
+  },
+  {
+   "id": "petty",
+   "emoji": "🏁",
+   "title": "Finishing 57th in the first Daytona 500",
+   "detail": "Prize money, 1959",
+   "price": 100.0,
+   "fact": "It went to Richard Petty, whose father Lee won the race.",
+   "source": "https://en.wikipedia.org/wiki/1959_Daytona_500"
+  },
+  {
+   "id": "screammunch",
+   "emoji": "😱",
+   "title": "The Scream by Edvard Munch",
+   "detail": "1895 pastel version, auction, 2012",
+   "price": 119922600.0,
+   "fact": "Munch made several versions of it.",
+   "source": "https://en.wikipedia.org/wiki/The_Scream"
+  },
+  {
+   "id": "nucouche",
+   "emoji": "🖼️",
+   "title": "A red-toned nude by Modigliani",
+   "detail": "Auction, 2015",
+   "price": 170405000.0,
+   "fact": "A collector in Shanghai bought it.",
+   "source": "https://en.wikipedia.org/wiki/Nu_couch%C3%A9"
+  },
+  {
+   "id": "adele",
+   "emoji": "✨",
+   "title": "Klimt's golden portrait of Adele",
+   "detail": "Sold in 2006",
+   "price": 135000000.0,
+   "fact": "It is covered in gold leaf, and was stolen by the Nazis.",
+   "source": "https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I"
+  },
+  {
+   "id": "dogspoker",
+   "emoji": "🐶",
+   "title": "The first Dogs Playing Poker painting",
+   "detail": "Auction, 2015",
+   "price": 658000.0,
+   "fact": "The famous ones were painted to advertise cigars.",
+   "source": "https://en.wikipedia.org/wiki/Dogs_Playing_Poker"
+  },
+  {
+   "id": "sagemarilyn",
+   "emoji": "💋",
+   "title": "Andy Warhol's sage blue Marilyn",
+   "detail": "Auction, 2022",
+   "price": 195000000.0,
+   "fact": "A woman once shot a stack of Warhol's Marilyn paintings with a pistol.",
+   "source": "https://en.wikipedia.org/wiki/Shot_Marilyns"
+  },
+  {
+   "id": "bluemarilyn",
+   "emoji": "💋",
+   "title": "Andy Warhol's light blue Marilyn",
+   "detail": "Price in 1967",
+   "price": 5000.0,
+   "fact": "A sister painting sold for $195 million in 2022.",
+   "source": "https://en.wikipedia.org/wiki/Shot_Marilyns"
+  },
+  {
+   "id": "balloondog",
+   "emoji": "🎈",
+   "title": "Jeff Koons' orange Balloon Dog",
+   "detail": "Auction, 2013",
+   "price": 58400000.0,
+   "fact": "A gallery visitor knocked over a small one, worth $42,000, in 2023.",
+   "source": "https://en.wikipedia.org/wiki/Balloon_Dog"
+  },
+  {
+   "id": "shark",
+   "emoji": "🦈",
+   "title": "A dead shark in a glass tank",
+   "detail": "Damien Hirst's art, reported price",
+   "price": 8000000.0,
+   "fact": "The first shark rotted, so it was replaced in 2006.",
+   "source": "https://en.wikipedia.org/wiki/The_Physical_Impossibility_of_Death_in_the_Mind_of_Someone_Living"
+  },
+  {
+   "id": "gothic",
+   "emoji": "👨‍🌾",
+   "title": "The painting American Gothic",
+   "detail": "Prize money, Chicago, 1930",
+   "price": 300.0,
+   "fact": "The models were the painter's sister and his dentist.",
+   "source": "https://en.wikipedia.org/wiki/American_Gothic"
+  },
+  {
+   "id": "nighthawks",
+   "emoji": "🌃",
+   "title": "Edward Hopper's Nighthawks",
+   "detail": "Bought by a museum, 1942",
+   "price": 3000.0,
+   "fact": "It shows people in a diner late at night.",
+   "source": "https://en.wikipedia.org/wiki/Nighthawks_(Hopper)"
+  },
+  {
+   "id": "monalisa",
+   "emoji": "🙂",
+   "title": "The insurance value of the Mona Lisa",
+   "detail": "1962",
+   "price": 100000000.0,
+   "fact": "It is still the highest insurance value ever put on a painting.",
+   "source": "https://en.wikipedia.org/wiki/Mona_Lisa"
+  },
+  {
+   "id": "duchamp",
+   "emoji": "🚽",
+   "title": "A urinal signed \"R. Mutt\"",
+   "detail": "Duchamp's Fountain, a later copy, 1999",
+   "price": 1760000.0,
+   "fact": "The 1917 original is lost.",
+   "source": "https://en.wikipedia.org/wiki/Fountain_(Duchamp)"
+  },
+  {
+   "id": "irises",
+   "emoji": "💐",
+   "title": "Van Gogh's Irises",
+   "detail": "Auction, 1987",
+   "price": 53900000.0,
+   "fact": "He painted it while staying in an asylum in France.",
+   "source": "https://en.wikipedia.org/wiki/Irises_(painting)"
+  },
+  {
+   "id": "gachet",
+   "emoji": "🧑‍⚕️",
+   "title": "Van Gogh's portrait of his doctor",
+   "detail": "Auction, 1990",
+   "price": 82500000.0,
+   "fact": "The buyer was a Japanese businessman, Ryoei Saito.",
+   "source": "https://en.wikipedia.org/wiki/Portrait_of_Dr._Gachet"
+  },
+  {
+   "id": "pollock1",
+   "emoji": "🎨",
+   "title": "A big Jackson Pollock drip painting",
+   "detail": "No. 5, 1948, first sale",
+   "price": 1500.0,
+   "fact": "It sold for a reported $140 million in 2006.",
+   "source": "https://en.wikipedia.org/wiki/No._5,_1948"
+  },
+  {
+   "id": "dekooning1",
+   "emoji": "🖌️",
+   "title": "De Kooning's painting Interchange",
+   "detail": "First sale, 1955",
+   "price": 4000.0,
+   "fact": "It sold for about $300 million in 2015.",
+   "source": "https://en.wikipedia.org/wiki/Interchange_(de_Kooning)"
+  },
+  {
+   "id": "cardplayers",
+   "emoji": "♠️",
+   "title": "Cézanne's The Card Players",
+   "detail": "Sold in 2011, estimate",
+   "price": 250000000.0,
+   "fact": "The royal family of Qatar bought it.",
+   "source": "https://en.wikipedia.org/wiki/The_Card_Players"
+  },
+  {
+   "id": "marry",
+   "emoji": "🌺",
+   "title": "Gauguin's When Will You Marry?",
+   "detail": "Tahiti painting, sold in 2015",
+   "price": 210000000.0,
+   "fact": "He painted it in 1892.",
+   "source": "https://en.wikipedia.org/wiki/When_Will_You_Marry%3F"
+  },
+  {
+   "id": "goldtoilet",
+   "emoji": "🚽",
+   "title": "A solid gold toilet that works",
+   "detail": "Maurizio Cattelan's art, auction, 2025",
+   "price": 12100000.0,
+   "fact": "Another one was stolen from an English palace in 2019.",
+   "source": "https://en.wikipedia.org/wiki/America_(Cattelan)"
+  },
+  {
+   "id": "hockney1",
+   "emoji": "🏊",
+   "title": "David Hockney's swimming pool painting",
+   "detail": "First sale, 1972",
+   "price": 18000.0,
+   "fact": "It sold for $90.3 million in 2018.",
+   "source": "https://en.wikipedia.org/wiki/Portrait_of_an_Artist_(Pool_with_Two_Figures)"
+  },
+  {
+   "id": "basquiat",
+   "emoji": "💀",
+   "title": "A skull painting by Basquiat",
+   "detail": "Auction, 2017",
+   "price": 110500000.0,
+   "fact": "It had sold for $19,000 in 1984.",
+   "source": "https://en.wikipedia.org/wiki/Untitled_(1982_Basquiat_skull_painting)"
+  },
+  {
+   "id": "haystack",
+   "emoji": "🌾",
+   "title": "One of Monet's haystack paintings",
+   "detail": "Auction, 2019",
+   "price": 110700000.0,
+   "fact": "Monet painted the same haystacks in changing light and weather.",
+   "source": "https://en.wikipedia.org/wiki/Haystacks_(Monet_series)"
+  },
+  {
+   "id": "freud",
+   "emoji": "🪑",
+   "title": "Three paintings of Lucian Freud",
+   "detail": "By Francis Bacon, auction, 2013",
+   "price": 142400000.0,
+   "fact": "It was the highest price for any artwork at auction at the time.",
+   "source": "https://en.wikipedia.org/wiki/Three_Studies_of_Lucian_Freud"
+  },
+  {
+   "id": "rothko",
+   "emoji": "🟧",
+   "title": "Rothko's Orange, Red, Yellow",
+   "detail": "Auction, 2012",
+   "price": 86882500.0,
+   "fact": "At the time, it was a record for art made after World War II.",
+   "source": "https://en.wikipedia.org/wiki/Orange,_Red,_Yellow"
+  },
+  {
+   "id": "spider",
+   "emoji": "🕷️",
+   "title": "A giant bronze spider sculpture",
+   "detail": "By Louise Bourgeois, auction, 2019",
+   "price": 32100000.0,
+   "fact": "It set a record for a sculpture by a woman.",
+   "source": "https://en.wikipedia.org/wiki/Spider_(Bourgeois)"
+  },
+  {
+   "id": "moonrise",
+   "emoji": "🌕",
+   "title": "An Ansel Adams photo of the Moon",
+   "detail": "Moonrise, Hernandez, auction, 2006",
+   "price": 609600.0,
+   "fact": "The same print had sold for $71,500 in 1971.",
+   "source": "https://en.wikipedia.org/wiki/Moonrise,_Hernandez,_New_Mexico"
+  },
+  {
+   "id": "onement",
+   "emoji": "🟦",
+   "title": "A blue painting with one white line",
+   "detail": "By Barnett Newman, auction, 2013",
+   "price": 43800000.0,
+   "fact": "It is 8.5 by 10 feet.",
+   "source": "https://en.wikipedia.org/wiki/Onement_VI"
+  },
+  {
+   "id": "voiceoffire",
+   "emoji": "🟥",
+   "title": "A painting of three stripes",
+   "detail": "Bought for Canada, 1989",
+   "price": 1800000.0,
+   "fact": "Some people made fun of it with striped T-shirts.",
+   "source": "https://en.wikipedia.org/wiki/Voice_of_Fire"
+  },
+  {
+   "id": "danaide",
+   "emoji": "🗿",
+   "title": "A bronze head by Brâncuși",
+   "detail": "Danaïde, auction, 2026",
+   "price": 107600000.0,
+   "fact": "In 2002, a Danaïde had set the sculpture record at $18.1 million.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_sculptures"
+  },
+  {
+   "id": "burtondiamond",
+   "emoji": "💎",
+   "title": "The Taylor-Burton Diamond",
+   "detail": "Won by Cartier at auction, 1969",
+   "price": 1050000.0,
+   "fact": "Actor Richard Burton bought it for Elizabeth Taylor soon after.",
+   "source": "https://en.wikipedia.org/wiki/Taylor%E2%80%93Burton_Diamond"
+  },
+  {
+   "id": "peregrina",
+   "emoji": "🦪",
+   "title": "A Valentine's pearl for Elizabeth Taylor",
+   "detail": "From Richard Burton, 1969",
+   "price": 37000.0,
+   "fact": "She once lost it, and found it in her puppy's mouth.",
+   "source": "https://en.wikipedia.org/wiki/La_Peregrina_pearl"
+  },
+  {
+   "id": "bluemoon",
+   "emoji": "🔷",
+   "title": "The Blue Moon of Josephine diamond",
+   "detail": "Auction, 2015",
+   "price": 48400000.0,
+   "fact": "It weighs only 12.03 carats.",
+   "source": "https://en.wikipedia.org/wiki/Blue_Moon_of_Josephine"
+  },
+  {
+   "id": "faberge",
+   "emoji": "🥚",
+   "title": "A lost royal Fabergé egg",
+   "detail": "Bought for scrap in the Midwest",
+   "price": 14000.0,
+   "fact": "The owner later learned that it had been made for Russia's royal family.",
+   "source": "https://en.wikipedia.org/wiki/Third_Imperial_Egg"
+  },
+  {
+   "id": "rothschild",
+   "emoji": "🐓",
+   "title": "The Rothschild Fabergé egg",
+   "detail": "Auction, 2007",
+   "price": 16500000.0,
+   "fact": "The Rothschilds were one of Fabergé's few private egg customers.",
+   "source": "https://en.wikipedia.org/wiki/Faberg%C3%A9_egg"
+  },
+  {
+   "id": "magnacarta",
+   "emoji": "📜",
+   "title": "A copy of the Magna Carta",
+   "detail": "From 1297, auction, 2007",
+   "price": 21300000.0,
+   "fact": "Kings of England kept reissuing it in return for new taxes.",
+   "source": "https://en.wikipedia.org/wiki/Magna_Carta"
+  },
+  {
+   "id": "baypsalm",
+   "emoji": "📖",
+   "title": "The first book printed in America",
+   "detail": "Bay Psalm Book, 1640, auction, 2013",
+   "price": 14200000.0,
+   "fact": "It was printed in Cambridge, Massachusetts.",
+   "source": "https://en.wikipedia.org/wiki/Bay_Psalm_Book"
+  },
+  {
+   "id": "firstfolio",
+   "emoji": "🎭",
+   "title": "The first big book of Shakespeare",
+   "detail": "First Folio, 1623, auction, 2020",
+   "price": 10000000.0,
+   "fact": "It came out seven years after he died.",
+   "source": "https://en.wikipedia.org/wiki/First_Folio"
+  },
+  {
+   "id": "ontheroad",
+   "emoji": "🛣️",
+   "title": "The first draft of On the Road",
+   "detail": "Jack Kerouac's scroll, auction, 2001",
+   "price": 2430000.0,
+   "fact": "He typed it in three weeks, on one long roll of paper.",
+   "source": "https://en.wikipedia.org/wiki/On_the_Road"
+  },
+  {
+   "id": "fleamarket",
+   "emoji": "🖼️",
+   "title": "An old picture frame from a flea market",
+   "detail": "It was hiding a treasure",
+   "price": 4.0,
+   "fact": "Behind the picture was an original Declaration of Independence print.",
+   "source": "https://en.wikipedia.org/wiki/Dunlap_broadside"
+  },
+  {
+   "id": "declaration",
+   "emoji": "🇺🇸",
+   "title": "A 1776 Declaration of Independence print",
+   "detail": "Auction, 2000",
+   "price": 8140000.0,
+   "fact": "It had been found behind a picture bought for $4 at a flea market.",
+   "source": "https://en.wikipedia.org/wiki/Dunlap_broadside"
+  },
+  {
+   "id": "sassoon",
+   "emoji": "📕",
+   "title": "A Hebrew Bible, over 1,000 years old",
+   "detail": "Codex Sassoon, auction, 2023",
+   "price": 38100000.0,
+   "fact": "It is one of the oldest nearly complete copies.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_books_and_manuscripts"
+  },
+  {
+   "id": "waldmap",
+   "emoji": "🗺️",
+   "title": "The first map to say \"America\"",
+   "detail": "From 1507, sold in 2003",
+   "price": 10000000.0,
+   "fact": "The Library of Congress bought it.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_books_and_manuscripts"
+  },
+  {
+   "id": "gutenberg",
+   "emoji": "✝️",
+   "title": "A Gutenberg Bible",
+   "detail": "Sold in 1978",
+   "price": 2200000.0,
+   "fact": "Just 49 are known to survive, and many aren't complete.",
+   "source": "https://en.wikipedia.org/wiki/Gutenberg_Bible"
+  },
+  {
+   "id": "brasher",
+   "emoji": "🦅",
+   "title": "A Brasher Doubloon gold coin",
+   "detail": "From 1787, auction, 2021",
+   "price": 9360000.0,
+   "fact": "Ephraim Brasher was a goldsmith in New York.",
+   "source": "https://en.wikipedia.org/wiki/Brasher_Doubloon"
+  },
+  {
+   "id": "flowinghair",
+   "emoji": "🪙",
+   "title": "One of the first US dollar coins",
+   "detail": "From 1794, sold in 2022",
+   "price": 12000000.0,
+   "fact": "The first ones were only made in 1794 and 1795.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_coins"
+  },
+  {
+   "id": "halfeagle",
+   "emoji": "🦅",
+   "title": "An 1822 gold five-dollar coin",
+   "detail": "Auction, 2021",
+   "price": 8400000.0,
+   "fact": "Two months earlier, a gold coin from 1787 had sold for even more.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_coins"
+  },
+  {
+   "id": "mapleleaf",
+   "emoji": "🍁",
+   "title": "A gold coin that weighs 100 kilograms",
+   "detail": "Big Maple Leaf, when stolen in 2017",
+   "price": 4000000.0,
+   "fact": "Thieves took it from a museum in Berlin at night.",
+   "source": "https://en.wikipedia.org/wiki/Big_Maple_Leaf"
+  },
+  {
+   "id": "treskilling",
+   "emoji": "📮",
+   "title": "A Swedish stamp in the wrong color",
+   "detail": "Treskilling Yellow, sold in 1996",
+   "price": 2300000.0,
+   "fact": "It should have been blue-green. Only one is known.",
+   "source": "https://en.wikipedia.org/wiki/Treskilling_Yellow"
+  },
+  {
+   "id": "jennyblock",
+   "emoji": "🛩️",
+   "title": "Four stamps with an upside-down plane",
+   "detail": "Inverted Jenny block, 2014",
+   "price": 4800000.0,
+   "fact": "They were printed in 1918.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_philatelic_items"
+  },
+  {
+   "id": "bordeaux",
+   "emoji": "✉️",
+   "title": "An old letter with two rare stamps",
+   "detail": "The Bordeaux Cover, 1993",
+   "price": 4000000.0,
+   "fact": "One stamp is blue, one is red, and both come from Mauritius.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_philatelic_items"
+  },
+  {
+   "id": "ponyexpress",
+   "emoji": "🐎",
+   "title": "Sending a letter by Pony Express",
+   "detail": "First price, half an ounce, 1860",
+   "price": 5.0,
+   "fact": "The service lasted just 18 months.",
+   "source": "https://en.wikipedia.org/wiki/Pony_Express"
+  },
+  {
+   "id": "nyancat",
+   "emoji": "🐱",
+   "title": "The Nyan Cat meme, as an NFT",
+   "detail": "Sold in 2021",
+   "price": 587000.0,
+   "fact": "The video was one of YouTube's most watched in 2011.",
+   "source": "https://en.wikipedia.org/wiki/Nyan_Cat"
+  },
+  {
+   "id": "disastergirl",
+   "emoji": "🔥",
+   "title": "The Disaster Girl meme, as an NFT",
+   "detail": "Sold in 2021",
+   "price": 486716.0,
+   "fact": "The fire was a training exercise. She was four years old.",
+   "source": "https://en.wikipedia.org/wiki/Disaster_Girl"
+  },
+  {
+   "id": "doge",
+   "emoji": "🐕",
+   "title": "The Doge meme, as an NFT",
+   "detail": "Sold in 2021",
+   "price": 4000000.0,
+   "fact": "The dog was a Shiba Inu named Kabosu.",
+   "source": "https://en.wikipedia.org/wiki/Doge_(meme)"
+  },
+  {
+   "id": "charliebit",
+   "emoji": "👶",
+   "title": "The \"Charlie Bit My Finger\" video",
+   "detail": "Sold as an NFT, 2021",
+   "price": 760999.0,
+   "fact": "It was once the most watched video on YouTube.",
+   "source": "https://en.wikipedia.org/wiki/Charlie_Bit_My_Finger"
+  },
+  {
+   "id": "clocknft",
+   "emoji": "⏲️",
+   "title": "An NFT that counted days in prison",
+   "detail": "\"Clock\", for Julian Assange, 2022",
+   "price": 52800000.0,
+   "fact": "A group of his supporters bought it together.",
+   "source": "https://en.wikipedia.org/wiki/List_of_most_expensive_non-fungible_tokens"
+  },
+  {
+   "id": "captain1",
+   "emoji": "🛡️",
+   "title": "The first Captain America comic",
+   "detail": "Auction, 2022",
+   "price": 3120000.0,
+   "fact": "Its cover shows him punching Hitler.",
+   "source": "https://en.wikipedia.org/wiki/Captain_America_Comics"
+  },
+  {
+   "id": "batman1",
+   "emoji": "🦇",
+   "title": "A near-mint copy of Batman number 1",
+   "detail": "Auction, 2021",
+   "price": 2200000.0,
+   "fact": "The Joker first appeared in this issue.",
+   "source": "https://en.wikipedia.org/wiki/Batman_(comic_book)"
+  },
+  {
+   "id": "sue",
+   "emoji": "🦖",
+   "title": "Sue the T. rex",
+   "detail": "Auction, 1997",
+   "price": 8300000.0,
+   "fact": "The Field Museum in Chicago won the auction.",
+   "source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)"
+  },
+  {
+   "id": "sueland",
+   "emoji": "🦴",
+   "title": "The first payment for Sue the T. rex",
+   "detail": "Paid to the landowner, 1990",
+   "price": 5000.0,
+   "fact": "After a court fight over who owned her, she sold for $8.3 million.",
+   "source": "https://en.wikipedia.org/wiki/Sue_(dinosaur)"
+  },
+  {
+   "id": "bigjohn",
+   "emoji": "🦕",
+   "title": "Big John the Triceratops",
+   "detail": "Auction, 2021",
+   "price": 7700000.0,
+   "fact": "It is the most expensive Triceratops ever sold.",
+   "source": "https://en.wikipedia.org/wiki/Big_John_(dinosaur)"
+  },
+  {
+   "id": "dinonest",
+   "emoji": "🪺",
+   "title": "A nest of ten dinosaur eggs",
+   "detail": "Auction, 1993",
+   "price": 76000.0,
+   "fact": "It was found in China.",
+   "source": "https://en.wikipedia.org/wiki/List_of_dinosaur_specimens_sold_at_auction"
+  },
+  {
+   "id": "cageskull",
+   "emoji": "🦖",
+   "title": "A dinosaur skull bought by Nicolas Cage",
+   "detail": "Auction, 2007",
+   "price": 270000.0,
+   "fact": "He gave it back, because it had been taken from its country illegally.",
+   "source": "https://en.wikipedia.org/wiki/List_of_dinosaur_specimens_sold_at_auction"
+  },
+  {
+   "id": "secretariat",
+   "emoji": "🐎",
+   "title": "The racehorse Secretariat",
+   "detail": "Sold in shares, before the Triple Crown",
+   "price": 6080000.0,
+   "fact": "He still holds the record time in all three Triple Crown races.",
+   "source": "https://en.wikipedia.org/wiki/Secretariat_(horse)"
+  },
+  {
+   "id": "fusaichi",
+   "emoji": "🐎",
+   "title": "The racehorse Fusaichi Pegasus",
+   "detail": "Reported price, 2000",
+   "price": 70000000.0,
+   "fact": "He had just won the Kentucky Derby.",
+   "source": "https://en.wikipedia.org/wiki/Fusaichi_Pegasus"
+  },
+  {
+   "id": "greenmonkey",
+   "emoji": "🐒",
+   "title": "A young racehorse, The Green Monkey",
+   "detail": "Auction, 2006",
+   "price": 16000000.0,
+   "fact": "He never won a race, and earned just $10,440.",
+   "source": "https://en.wikipedia.org/wiki/The_Green_Monkey"
+  },
+  {
+   "id": "seabiscuit",
+   "emoji": "🏇",
+   "title": "The racehorse Seabiscuit, early on",
+   "detail": "Price in some of his first races",
+   "price": 2500.0,
+   "fact": "Nobody bought him. He later sold for $8,000, and became a star.",
+   "source": "https://en.wikipedia.org/wiki/Seabiscuit"
+  },
+  {
+   "id": "clonecat",
+   "emoji": "🐈",
+   "title": "A clone of a pet cat",
+   "detail": "Little Nicky, 2004",
+   "price": 50000.0,
+   "fact": "He was the first cloned cat ever sold.",
+   "source": "https://en.wikipedia.org/wiki/Little_Nicky_(cat)"
+  },
+  {
+   "id": "clonehorse",
+   "emoji": "🧬",
+   "title": "Cloning a horse",
+   "detail": "Price from a US company, 2000s",
+   "price": 85000.0,
+   "fact": "Dolly the cloned sheep was named after Dolly Parton.",
+   "source": "https://en.wikipedia.org/wiki/Dolly_(sheep)"
+  },
+  {
+   "id": "jumbo",
+   "emoji": "🐘",
+   "title": "Jumbo the elephant",
+   "detail": "Bought by P. T. Barnum, 1882",
+   "price": 10000.0,
+   "fact": "He is the reason we use the word \"jumbo\".",
+   "source": "https://en.wikipedia.org/wiki/Jumbo"
+  },
+  {
+   "id": "koi",
+   "emoji": "🎏",
+   "title": "One koi fish",
+   "detail": "Record price, 2018",
+   "price": 2000000.0,
+   "fact": "A collector from China bought it.",
+   "source": "https://en.wikipedia.org/wiki/Koi"
+  },
+  {
+   "id": "cow",
+   "emoji": "🐄",
+   "title": "One cow, Viatina-19",
+   "detail": "Valued in 2023",
+   "price": 4900000.0,
+   "fact": "She is one of the most expensive cows in the world.",
+   "source": "https://en.wikipedia.org/wiki/Viatina-19"
+  },
+  {
+   "id": "pigeon",
+   "emoji": "🐦",
+   "title": "A racing pigeon named New Kim",
+   "detail": "Auction, 2020",
+   "price": 1900000.0,
+   "fact": "The buyer was from China.",
+   "source": "https://en.wikipedia.org/wiki/Racing_pigeon"
+  },
+  {
+   "id": "rosaparks",
+   "emoji": "🚌",
+   "title": "Rosa Parks' punishment",
+   "detail": "Fine and court costs, 1955",
+   "price": 14.0,
+   "fact": "The bus boycott that followed lasted 381 days.",
+   "source": "https://en.wikipedia.org/wiki/Rosa_Parks"
+  },
+  {
+   "id": "scopes",
+   "emoji": "🐵",
+   "title": "The fine for teaching evolution",
+   "detail": "Scopes trial, Tennessee, 1925",
+   "price": 100.0,
+   "fact": "It was later overturned on a technicality.",
+   "source": "https://en.wikipedia.org/wiki/Scopes_trial"
+  },
+  {
+   "id": "anthony",
+   "emoji": "🗳️",
+   "title": "Susan B. Anthony's fine for voting",
+   "detail": "New York, 1870s",
+   "price": 100.0,
+   "fact": "She told the judge she would never pay it.",
+   "source": "https://en.wikipedia.org/wiki/Susan_B._Anthony"
+  },
+  {
+   "id": "billykid",
+   "emoji": "🤠",
+   "title": "The reward for Billy the Kid",
+   "detail": "New Mexico, 1880",
+   "price": 500.0,
+   "fact": "The governor offered it twice, because Billy escaped.",
+   "source": "https://en.wikipedia.org/wiki/Billy_the_Kid"
+  },
+  {
+   "id": "booth",
+   "emoji": "🎩",
+   "title": "The reward for John Wilkes Booth",
+   "detail": "After Lincoln was killed, 1865",
+   "price": 50000.0,
+   "fact": "Two of his helpers had rewards of $25,000 each.",
+   "source": "https://en.wikipedia.org/wiki/Assassination_of_Abraham_Lincoln"
+  },
+  {
+   "id": "dbcooper",
+   "emoji": "🪂",
+   "title": "D. B. Cooper's ransom",
+   "detail": "Plane hijacking, 1971",
+   "price": 200000.0,
+   "fact": "He also asked for four parachutes, then jumped out and vanished.",
+   "source": "https://en.wikipedia.org/wiki/D._B._Cooper"
+  },
+  {
+   "id": "gardner",
+   "emoji": "🖼️",
+   "title": "The reward for 13 stolen artworks",
+   "detail": "Gardner Museum, Boston, stolen in 1990",
+   "price": 10000000.0,
+   "fact": "Empty frames still hang where the paintings were.",
+   "source": "https://en.wikipedia.org/wiki/Isabella_Stewart_Gardner_Museum_theft"
+  },
+  {
+   "id": "netflixprize",
+   "emoji": "🍿",
+   "title": "The prize for improving Netflix's picks",
+   "detail": "Netflix Prize, 2009",
+   "price": 1000000.0,
+   "fact": "The winners beat Netflix's own system by 10.06%.",
+   "source": "https://en.wikipedia.org/wiki/Netflix_Prize"
+  },
+  {
+   "id": "washington",
+   "emoji": "🇺🇸",
+   "title": "George Washington's pay as president",
+   "detail": "Per year, 1789",
+   "price": 25000.0,
+   "fact": "Today the president earns $400,000 a year.",
+   "source": "https://en.wikipedia.org/wiki/President_of_the_United_States"
+  },
+  {
+   "id": "turk",
+   "emoji": "♟️",
+   "title": "A famous \"robot\" chess player",
+   "detail": "The Mechanical Turk, 1830s",
+   "price": 400.0,
+   "fact": "A person was hiding inside. It once beat Napoleon.",
+   "source": "https://en.wikipedia.org/wiki/Mechanical_Turk"
+  },
+  {
+   "id": "toothfairy",
+   "emoji": "🦷",
+   "title": "One tooth, from the Tooth Fairy",
+   "detail": "US average, 2013 survey",
+   "price": 3.7,
+   "fact": "Only 3% of children got a dollar or less in that survey.",
+   "source": "https://en.wikipedia.org/wiki/Tooth_fairy"
+  },
+  {
+   "id": "fermat",
+   "emoji": "📐",
+   "title": "The prize for solving a 350-year puzzle",
+   "detail": "Fermat's Last Theorem, 1997",
+   "price": 50000.0,
+   "fact": "Fermat wrote that he had a proof, but the margin was too small.",
+   "source": "https://en.wikipedia.org/wiki/Fermat's_Last_Theorem"
+  },
+  {
+   "id": "millennium",
+   "emoji": "🧮",
+   "title": "Solving one of math's hardest problems",
+   "detail": "Millennium Prize, each",
+   "price": 1000000.0,
+   "fact": "One winner, Grigori Perelman, turned the money down.",
+   "source": "https://en.wikipedia.org/wiki/Millennium_Prize_Problems"
+  },
+  {
+   "id": "macarthur",
+   "emoji": "💡",
+   "title": "A MacArthur \"genius grant\"",
+   "detail": "Paid over five years",
+   "price": 800000.0,
+   "fact": "The money comes with no strings attached.",
+   "source": "https://en.wikipedia.org/wiki/MacArthur_Fellows_Program"
+  },
+  {
+   "id": "pulitzer",
+   "emoji": "📰",
+   "title": "Winning a Pulitzer Prize",
+   "detail": "Cash with the prize",
+   "price": 15000.0,
+   "fact": "It went up from $10,000 in 2017.",
+   "source": "https://en.wikipedia.org/wiki/Pulitzer_Prize"
+  },
+  {
+   "id": "deepblue",
+   "emoji": "♟️",
+   "title": "Beating Garry Kasparov at chess",
+   "detail": "IBM's Deep Blue, winner's prize, 1997",
+   "price": 700000.0,
+   "fact": "Kasparov had won their first match the year before.",
+   "source": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)"
+  },
+  {
+   "id": "jennings",
+   "emoji": "❓",
+   "title": "Ken Jennings' Jeopardy! streak",
+   "detail": "Winnings from his first run, 2004",
+   "price": 2522700.0,
+   "fact": "He now hosts the show.",
+   "source": "https://en.wikipedia.org/wiki/Ken_Jennings"
+  },
+  {
+   "id": "powerball",
+   "emoji": "🎱",
+   "title": "The biggest lottery jackpot ever",
+   "detail": "Powerball, 2022",
+   "price": 2040000000.0,
+   "fact": "One man, Edwin Castro, won it all.",
+   "source": "https://en.wikipedia.org/wiki/Powerball"
+  },
+  {
+   "id": "survivor",
+   "emoji": "🔥",
+   "title": "Winning Survivor",
+   "detail": "Grand prize",
+   "price": 1000000.0,
+   "fact": "The winner is called the \"Sole Survivor\".",
+   "source": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)"
+  },
+  {
+   "id": "seinfeld",
+   "emoji": "🥨",
+   "title": "One more episode of Seinfeld",
+   "detail": "Offered to Jerry Seinfeld",
+   "price": 5000000.0,
+   "fact": "NBC wanted a tenth season. He said no.",
+   "source": "https://en.wikipedia.org/wiki/Seinfeld"
+  },
+  {
+   "id": "friends",
+   "emoji": "🛋️",
+   "title": "Starring in one episode of Friends",
+   "detail": "Each main actor, last two seasons",
+   "price": 1000000.0,
+   "fact": "In the first season, they each made $22,500.",
+   "source": "https://en.wikipedia.org/wiki/Friends"
+  },
+  {
+   "id": "simpsons",
+   "emoji": "🍩",
+   "title": "Voicing one episode of The Simpsons",
+   "detail": "Each main actor, until 1998",
+   "price": 30000.0,
+   "fact": "Their pay later went up to $400,000 an episode.",
+   "source": "https://en.wikipedia.org/wiki/The_Simpsons"
+  },
+  {
+   "id": "rings",
+   "emoji": "💍",
+   "title": "Making The Rings of Power",
+   "detail": "Amazon's TV deal, five seasons",
+   "price": 1000000000.0,
+   "fact": "The TV rights alone cost close to $250 million.",
+   "source": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
+  },
+  {
+   "id": "flappy",
+   "emoji": "🐤",
+   "title": "One day of Flappy Bird money",
+   "detail": "What the game earned, 2014",
+   "price": 50000.0,
+   "fact": "Its maker took it down anyway.",
+   "source": "https://en.wikipedia.org/wiki/Flappy_Bird"
+  },
+  {
+   "id": "everest",
+   "emoji": "🏔️",
+   "title": "A permit to climb Mount Everest",
+   "detail": "Nepal, 2017",
+   "price": 11000.0,
+   "fact": "One climber who skipped it was caught partway up.",
+   "source": "https://en.wikipedia.org/wiki/Mount_Everest"
+  },
+  {
+   "id": "julep",
+   "emoji": "🌿",
+   "title": "A mint julep in a gold-plated cup",
+   "detail": "Kentucky Derby",
+   "price": 1000.0,
+   "fact": "It is the Derby's traditional drink.",
+   "source": "https://en.wikipedia.org/wiki/Mint_julep"
+  },
+  {
+   "id": "pizzahut",
+   "emoji": "🍕",
+   "title": "Starting Pizza Hut",
+   "detail": "A loan from Mom, 1958",
+   "price": 600.0,
+   "fact": "Two brothers opened the first one in Wichita, Kansas.",
+   "source": "https://en.wikipedia.org/wiki/Pizza_Hut"
+  },
+  {
+   "id": "costco",
+   "emoji": "🌭",
+   "title": "A hot dog and soda at Costco",
+   "detail": "US price",
+   "price": 1.5,
+   "fact": "In 2024, the boss promised it would not go up while he is in charge.",
+   "source": "https://en.wikipedia.org/wiki/Costco"
+  },
+  {
+   "id": "coffee",
+   "emoji": "☕",
+   "title": "What the McDonald's coffee victim asked",
+   "detail": "Before going to court, 1990s",
+   "price": 20000.0,
+   "fact": "McDonald's refused. The jury awarded her over $2.8 million.",
+   "source": "https://en.wikipedia.org/wiki/Liebeck_v._McDonald's_Restaurants"
+  },
+  {
+   "id": "tuna",
+   "emoji": "🐟",
+   "title": "One giant tuna fish",
+   "detail": "Tokyo fish market, 2019",
+   "price": 3100000.0,
+   "fact": "It weighed 618 pounds.",
+   "source": "https://en.wikipedia.org/wiki/Pacific_bluefin_tuna"
+  },
+  {
+   "id": "sundae",
+   "emoji": "🍨",
+   "title": "An ice cream sundae covered in gold",
+   "detail": "Serendipity 3, New York",
+   "price": 1000.0,
+   "fact": "It is topped with edible gold leaf.",
+   "source": "https://en.wikipedia.org/wiki/Serendipity_3"
+  },
+  {
+   "id": "screameagle",
+   "emoji": "🍷",
+   "title": "One bottle of Screaming Eagle wine",
+   "detail": "Charity auction, 2000",
+   "price": 500000.0,
+   "fact": "The money went to charity in Napa Valley.",
+   "source": "https://en.wikipedia.org/wiki/Screaming_Eagle_Winery_and_Vineyards"
+  },
+  {
+   "id": "lafite",
+   "emoji": "🍾",
+   "title": "A bottle of Château Lafite Rothschild",
+   "detail": "Auction, 2010",
+   "price": 233973.0,
+   "fact": "It set a world record at the time.",
+   "source": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Lafite_Rothschild"
+  },
+  {
+   "id": "tequila",
+   "emoji": "🥃",
+   "title": "A bottle of luxury tequila",
+   "detail": "Sold in Mexico, 2006",
+   "price": 225000.0,
+   "fact": "It came from the company Tequila Ley .925.",
+   "source": "https://en.wikipedia.org/wiki/Tequila"
+  },
+  {
+   "id": "watermelon",
+   "emoji": "🍉",
+   "title": "One black Densuke watermelon",
+   "detail": "Japan, auction, 2008",
+   "price": 6300.0,
+   "fact": "They can weigh up to 24 pounds.",
+   "source": "https://en.wikipedia.org/wiki/Watermelon"
+  },
+  {
+   "id": "caviar",
+   "emoji": "🥄",
+   "title": "A kilogram of the rarest caviar",
+   "detail": "Almas, from Iran",
+   "price": 34500.0,
+   "fact": "The name comes from the Persian word for diamond.",
+   "source": "https://en.wikipedia.org/wiki/Caviar"
+  },
+  {
+   "id": "grapes",
+   "emoji": "🍇",
+   "title": "A bunch of Ruby Roman grapes",
+   "detail": "Japan, auction, 2016",
+   "price": 8400.0,
+   "fact": "There were 26 grapes in the bunch.",
+   "source": "https://en.wikipedia.org/wiki/Ruby_Roman"
+  }
+ ],
+ "daily": [
+  [
+   "dynatac",
+   "swoosh",
+   "banana",
+   "hopemail",
+   "stan"
+  ],
+  [
+   "iphone",
+   "ds",
+   "twitter",
+   "jordans",
+   "wutang"
+  ],
+  [
+   "glass",
+   "eagle",
+   "rhein",
+   "odyssey",
+   "pixels"
+  ],
+  [
+   "visionpro",
+   "strad",
+   "n64",
+   "shredded",
+   "woodstock"
+  ],
+  [
+   "lisa",
+   "salvator",
+   "louisiana",
+   "modelt",
+   "sx70"
+  ],
+  [
+   "goldwatch",
+   "flatiron",
+   "pinkstar",
+   "oscars",
+   "ape"
+  ],
+  [
+   "marilyn",
+   "apex",
+   "apple1",
+   "fyre",
+   "arizona"
+  ],
+  [
+   "burj",
+   "next",
+   "superbowl",
+   "elmo",
+   "wii"
+  ],
+  [
+   "palm",
+   "slippers",
+   "mantle",
+   "whatsapp",
+   "barbie"
+  ],
+  [
+   "ipad",
+   "banana2",
+   "rpi",
+   "empire",
+   "delorean"
+  ],
+  [
+   "pinkdress",
+   "superman",
+   "rabbit",
+   "petrock",
+   "hp35"
+  ],
+  [
+   "guiana",
+   "macallan",
+   "furby",
+   "codex",
+   "xbox"
+  ],
+  [
+   "daytona",
+   "constitution",
+   "kindle",
+   "gameboy",
+   "hollywood"
+  ],
+  [
+   "patek",
+   "jenny",
+   "ps3",
+   "walkman",
+   "disneyland"
+  ],
+  [
+   "cray",
+   "segway",
+   "atari",
+   "comicpay",
+   "pointing"
+  ],
+  [
+   "tyres",
+   "caesars",
+   "action",
+   "ps1",
+   "everydays"
+  ],
+  [
+   "juicero",
+   "alaska",
+   "iss",
+   "birkin",
+   "nes"
+  ],
+  [
+   "etch",
+   "slr",
+   "mario",
+   "c64",
+   "brooklyn"
+  ],
+  [
+   "webb",
+   "colortv",
+   "slinky",
+   "mac",
+   "kobe"
+  ],
+  [
+   "cassini",
+   "monitor",
+   "coke",
+   "dirtydancing",
+   "modela"
+  ],
+  [
+   "youtube",
+   "fermat",
+   "gonewind",
+   "xbox360",
+   "gullwing"
+  ],
+  [
+   "perseverance",
+   "kingkong",
+   "flamingo",
+   "seabiscuit",
+   "firephone"
+  ],
+  [
+   "danaide",
+   "erie",
+   "ponyexpress",
+   "dcs100",
+   "eniac"
+  ],
+  [
+   "pizzahut",
+   "nowhere",
+   "treskilling",
+   "odyssey2001",
+   "dekooning1"
+  ],
+  [
+   "dnd",
+   "windows1",
+   "booth",
+   "willis",
+   "trevita"
+  ],
+  [
+   "ampex",
+   "rumble",
+   "ts1000",
+   "royale",
+   "allegiant"
+  ],
+  [
+   "pinto",
+   "unplugged",
+   "gamecom",
+   "mojang",
+   "netflixprize"
+  ],
+  [
+   "brownie",
+   "clocknft",
+   "mapleleaf",
+   "simpsons",
+   "popeenzo"
+  ],
+  [
+   "toast",
+   "charliebit",
+   "freud",
+   "magickingdom",
+   "jefferson"
+  ],
+  [
+   "blacklotus",
+   "redeemer",
+   "lhc",
+   "ti994",
+   "steelbattalion"
+  ],
+  [
+   "teslacom",
+   "clocktowers",
+   "alcatraz",
+   "pontiac",
+   "lion"
+  ],
+  [
+   "toothfairy",
+   "theroom",
+   "millennium",
+   "luxor",
+   "cessna"
+  ],
+  [
+   "aibo",
+   "stanley",
+   "pixardisney",
+   "biltmore",
+   "gutenberg"
+  ],
+  [
+   "dx7",
+   "homealone",
+   "playboy",
+   "kinect",
+   "marvel"
+  ],
+  [
+   "wiiu",
+   "trieste",
+   "matrix",
+   "scarab",
+   "bordeaux"
+  ],
+  [
+   "levittown",
+   "threeds",
+   "walkoffame",
+   "slack",
+   "doge"
+  ],
+  [
+   "macportable",
+   "voicecom",
+   "koi",
+   "interstate",
+   "hindenburg"
+  ],
+  [
+   "bttf",
+   "switch",
+   "faberge",
+   "apollo",
+   "pigeon"
+  ],
+  [
+   "airpodsmax",
+   "gachet",
+   "ibm5100",
+   "ringo",
+   "rubik"
+  ],
+  [
+   "trigger",
+   "timemachine",
+   "scopes",
+   "endeavour",
+   "bigjohn"
+  ],
+  [
+   "dreamcast",
+   "mustangplane",
+   "atv",
+   "shopcom",
+   "speakspell"
+  ],
+  [
+   "jennyblock",
+   "kane",
+   "wrightflyer",
+   "rothko",
+   "mastersys"
+  ],
+  [
+   "nucouche",
+   "steamdeck",
+   "tomahawk",
+   "waldmap",
+   "willie"
+  ],
+  [
+   "brasher",
+   "kenbak",
+   "dart",
+   "duchamp",
+   "clerks"
+  ],
+  [
+   "airboat",
+   "sharknado",
+   "railroad",
+   "birthday",
+   "falconheavy"
+  ],
+  [
+   "ruthsalary",
+   "spider",
+   "niihau",
+   "wtc",
+   "vic20"
+  ],
+  [
+   "hp9100",
+   "android",
+   "alifrazier",
+   "frontier",
+   "bertha"
+  ],
+  [
+   "scream",
+   "amiga",
+   "instagram",
+   "zune",
+   "lennonrolls"
+  ],
+  [
+   "deepblue",
+   "tgcd",
+   "blockbuster",
+   "sassoon",
+   "pulsar"
+  ],
+  [
+   "sagemarilyn",
+   "xerox914",
+   "hepburn",
+   "moonbuggy",
+   "gamecube"
+  ],
+  [
+   "wagner",
+   "coffee",
+   "w196",
+   "disastergirl",
+   "ps5"
+  ],
+  [
+   "watermelon",
+   "cow",
+   "geocities",
+   "channelf",
+   "fallingwater"
+  ],
+  [
+   "spidermusical",
+   "screameagle",
+   "tam",
+   "baypsalm",
+   "rosaparks"
+  ],
+  [
+   "psycho",
+   "clipper",
+   "washpost",
+   "hammerstrad",
+   "washington"
+  ],
+  [
+   "ruthjersey",
+   "yankeestadium",
+   "hololens",
+   "wholefoods",
+   "costco"
+  ],
+  [
+   "greenmonkey",
+   "ontheroad",
+   "bigdig",
+   "ramac",
+   "segacd"
+  ],
+  [
+   "basquiat",
+   "plan9",
+   "curry",
+   "hp65",
+   "snuggie"
+  ],
+  [
+   "monoboard",
+   "gardner",
+   "speedmaster",
+   "avatar",
+   "gbcamera"
+  ],
+  [
+   "julep",
+   "travolta",
+   "fusaichi",
+   "cloudgate",
+   "curta"
+  ],
+  [
+   "ps2",
+   "startac",
+   "clonecat",
+   "sphere",
+   "captain1"
+  ],
+  [
+   "lucasfilm",
+   "liberty",
+   "atarist",
+   "magnacarta",
+   "rio"
+  ],
+  [
+   "pdp8",
+   "greekwedding",
+   "manhattan",
+   "cageskull",
+   "ngage"
+  ],
+  [
+   "lovinit",
+   "irises",
+   "duesenberg",
+   "searshouse",
+   "cdc6600"
+  ],
+  [
+   "kfc",
+   "adele",
+   "chinese",
+   "ouya",
+   "orteig"
+  ],
+  [
+   "veneno",
+   "jennings",
+   "frozen",
+   "sbring",
+   "cdp101"
+  ],
+  [
+   "myspace",
+   "gadsden",
+   "evildead",
+   "putty",
+   "tr808"
+  ],
+  [
+   "pulitzer",
+   "quicktake",
+   "getout",
+   "petronas",
+   "nevermind"
+  ],
+  [
+   "sprucegoose",
+   "pdp1",
+   "batmobile",
+   "jumbo",
+   "rings"
+  ],
+  [
+   "shrek",
+   "burtondiamond",
+   "pcjr",
+   "swinger",
+   "db5"
+  ],
+  [
+   "lionking",
+   "zappos",
+   "newton",
+   "sueland",
+   "porsche959"
+  ],
+  [
+   "petty",
+   "shark",
+   "pet",
+   "antilia",
+   "gijoe"
+  ],
+  [
+   "airstream",
+   "queenmary",
+   "bleach",
+   "powerball",
+   "fortknox"
+  ],
+  [
+   "astrodome",
+   "trs100",
+   "beats",
+   "leia",
+   "billykid"
+  ],
+  [
+   "snowwhite",
+   "secretariat",
+   "rocketpen",
+   "taipei101",
+   "grapes"
+  ],
+  [
+   "bullitt",
+   "jordandeal",
+   "genesis",
+   "cube",
+   "dippindots"
+  ],
+  [
+   "cleopatra",
+   "ipod",
+   "apple3",
+   "b29",
+   "ferris"
+  ],
+  [
+   "dylan",
+   "xprize",
+   "screammunch",
+   "atomlab",
+   "yugo"
+  ],
+  [
+   "b2",
+   "hartley",
+   "flowinghair",
+   "monticello",
+   "monopatent"
+  ],
+  [
+   "cdi",
+   "wagner1933",
+   "rosebowl",
+   "bluemoon",
+   "haystack"
+  ],
+  [
+   "spacepen",
+   "peregrina",
+   "guantanamo",
+   "et",
+   "bilbao"
+  ],
+  [
+   "bellagio",
+   "frenchfry",
+   "firstfolio",
+   "pollock1",
+   "altairbasic"
+  ],
+  [
+   "mclarenf1",
+   "nyancat",
+   "iamrich",
+   "anthony",
+   "skype"
+  ],
+  [
+   "aicom",
+   "bluemarilyn",
+   "victoria",
+   "seinfeld",
+   "snes"
+  ],
+  [
+   "fleamarket",
+   "clonehorse",
+   "biosphere",
+   "sbshare",
+   "onement"
+  ],
+  [
+   "pixelsense",
+   "ironsides",
+   "monalisa",
+   "ps4",
+   "sue"
+  ],
+  [
+   "casablanca",
+   "basketrules",
+   "supreme",
+   "olpc",
+   "moonrise"
+  ],
+  [
+   "voiceoffire",
+   "grid",
+   "chromecast",
+   "pentagon",
+   "toystory"
+  ],
+  [
+   "stengel",
+   "cardplayers",
+   "esquire",
+   "sr71tire",
+   "parasite"
+  ],
+  [
+   "moviepass",
+   "balloondog",
+   "oz",
+   "ibm1401",
+   "londonbridge"
+  ],
+  [
+   "lafite",
+   "xeroxstar",
+   "marinabay",
+   "blackstrat",
+   "turk"
+  ],
+  [
+   "castaway",
+   "nighthawks",
+   "dbcooper",
+   "virginislands",
+   "sega32x"
+  ],
+  [
+   "friends",
+   "akashi",
+   "pixarjobs",
+   "hockney1",
+   "simon"
+  ],
+  [
+   "encarta",
+   "tumblr",
+   "handofgod",
+   "primer",
+   "dogspoker"
+  ],
+  [
+   "heisman",
+   "prius",
+   "mallofamerica",
+   "goldtoilet",
+   "gba"
+  ],
+  [
+   "penthouse",
+   "sundae",
+   "rothschild",
+   "xboxone",
+   "macarthur"
+  ],
+  [
+   "declaration",
+   "dinonest",
+   "caviar",
+   "commanders",
+   "vectrex"
+  ],
+  [
+   "tequila",
+   "nexusq",
+   "masters",
+   "halfeagle",
+   "roadrunner"
+  ],
+  [
+   "philippines",
+   "playdate",
+   "astron",
+   "marry",
+   "batman1"
+  ],
+  [
+   "simonphone",
+   "survivor",
+   "tuna",
+   "psp",
+   "greenland"
+  ],
+  [
+   "gothic",
+   "tucker",
+   "mcdonalds",
+   "superman78",
+   "flappy"
+  ],
+  [
+   "myspace2",
+   "washmonument",
+   "axiom",
+   "everest",
+   "tb303"
+  ],
+  [
+   "fordcarrier",
+   "gamegear",
+   "compaq",
+   "atlantic",
+   "kingdaka"
+  ],
+  [
+   "tito",
+   "hulahoop",
+   "volt",
+   "fairlight",
+   "a380"
+  ],
+  [
+   "intelli",
+   "iphonex",
+   "blackie",
+   "twitch",
+   "spacetoilet"
+  ],
+  [
+   "mangalyaan",
+   "yeezy",
+   "gremlin",
+   "cession",
+   "fenway"
+  ]
+ ],
+ "packs": [
+  {
+   "id": "tech",
+   "name": "Retro Tech",
+   "emoji": "💾",
+   "items": [
+    "trs80",
+    "apple2",
+    "osborne",
+    "ibmpc",
+    "altair"
+   ]
+  },
+  {
+   "id": "consoles",
+   "name": "Console Misfits",
+   "emoji": "🕹️",
+   "items": [
+    "neogeo",
+    "threedo",
+    "jaguar",
+    "saturn",
+    "virtualboy"
+   ]
+  },
+  {
+   "id": "movies",
+   "name": "Movie Budgets",
+   "emoji": "🎬",
+   "items": [
+    "mariachi",
+    "napoleon",
+    "jaws",
+    "starwars",
+    "titanic"
+   ]
+  },
+  {
+   "id": "builds",
+   "name": "Big Builds",
+   "emoji": "🏗️",
+   "items": [
+    "whitehouse",
+    "rushmore",
+    "needle",
+    "arch",
+    "hoover"
+   ]
+  },
+  {
+   "id": "garage",
+   "name": "Dream Garage",
+   "emoji": "🏎️",
+   "items": [
+    "nano",
+    "mustang",
+    "corvette",
+    "f40",
+    "gto"
+   ]
+  }
+ ]
+}
